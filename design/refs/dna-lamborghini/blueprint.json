@@ -1,0 +1,605 @@
+{
+  "title": "Automobili Lamborghini - Official Website | Lamborghini.com",
+  "url": "https://www.lamborghini.com/en-en",
+  "fonts": [
+    [
+      "LamboType",
+      396
+    ],
+    [
+      "Open Sans",
+      2
+    ]
+  ],
+  "type": {
+    "h1": {
+      "text": "TEMERARIO SUPER TROFEO",
+      "family": "LamboType",
+      "size": "120px",
+      "weight": "400",
+      "lineHeight": "110px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "transform": "uppercase"
+    },
+    "h2": {
+      "text": "MOTORSPORT",
+      "family": "LamboType",
+      "size": "27px",
+      "weight": "400",
+      "lineHeight": "37px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "transform": "uppercase"
+    },
+    "h3": {
+      "text": "TEMERARIO SPYDER",
+      "family": "LamboType",
+      "size": "120px",
+      "weight": "400",
+      "lineHeight": "110px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "transform": "uppercase"
+    },
+    "body": {
+      "text": "MENU",
+      "family": "LamboType",
+      "size": "18px",
+      "weight": "400",
+      "lineHeight": "28px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "transform": "uppercase"
+    },
+    "small": null,
+    "link": {
+      "text": "",
+      "family": "LamboType",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "transform": "none"
+    }
+  },
+  "palette": [
+    [
+      "fg rgb(255, 255, 255)",
+      135
+    ],
+    [
+      "fg rgb(32, 32, 32)",
+      131
+    ],
+    [
+      "border rgb(32, 32, 32)",
+      131
+    ],
+    [
+      "border rgb(255, 255, 255)",
+      116
+    ],
+    [
+      "fg rgb(0, 0, 0)",
+      56
+    ],
+    [
+      "border rgb(0, 0, 0)",
+      56
+    ],
+    [
+      "fg rgb(245, 245, 245)",
+      50
+    ],
+    [
+      "border rgb(245, 245, 245)",
+      48
+    ],
+    [
+      "fg rgb(118, 118, 118)",
+      11
+    ],
+    [
+      "border rgb(118, 118, 118)",
+      11
+    ],
+    [
+      "fg rgb(220, 220, 220)",
+      6
+    ],
+    [
+      "border rgb(220, 220, 220)",
+      6
+    ],
+    [
+      "bg rgb(0, 0, 0)",
+      5
+    ],
+    [
+      "fg rgb(150, 150, 150)",
+      5
+    ],
+    [
+      "border rgb(150, 150, 150)",
+      5
+    ],
+    [
+      "bg rgb(255, 255, 255)",
+      4
+    ],
+    [
+      "bg rgb(255, 192, 0)",
+      3
+    ],
+    [
+      "fg rgb(73, 73, 73)",
+      3
+    ],
+    [
+      "border rgb(73, 73, 73)",
+      3
+    ],
+    [
+      "bg rgb(145, 115, 0)",
+      3
+    ]
+  ],
+  "bodyBg": "rgb(255, 255, 255)",
+  "htmlBg": "rgba(0, 0, 0, 0)",
+  "sections": [
+    {
+      "top": 0,
+      "height": 900,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": "MOTORSPORT",
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "normal",
+        "children": 2
+      },
+      "imageCount": 28
+    },
+    {
+      "top": 900,
+      "height": 232,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "24px",
+        "children": 2
+      },
+      "imageCount": 1
+    },
+    {
+      "top": 1132,
+      "height": 1018,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "normal",
+        "children": 3
+      },
+      "imageCount": 31
+    },
+    {
+      "top": 2150,
+      "height": 288,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "normal",
+        "children": 2
+      },
+      "imageCount": 2
+    },
+    {
+      "top": 2438,
+      "height": 900,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": "TEMERARIO SPYDER",
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "24px",
+        "children": 6
+      },
+      "imageCount": 24
+    },
+    {
+      "top": 3338,
+      "height": 248,
+      "paddingTop": "64px",
+      "paddingBottom": "64px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": {
+        "display": "grid",
+        "columns": "216px 216px 216px 144px",
+        "gap": "16px 24px",
+        "children": 10
+      },
+      "imageCount": 11
+    },
+    {
+      "top": 3586,
+      "height": 238,
+      "paddingTop": "64px",
+      "paddingBottom": "64px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": null,
+      "imageCount": 1
+    },
+    {
+      "top": 3824,
+      "height": 378,
+      "paddingTop": "40px",
+      "paddingBottom": "40px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": null,
+      "imageCount": 0
+    }
+  ],
+  "nav": {
+    "position": "fixed",
+    "top": 0,
+    "height": 104,
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "none",
+    "borderBottom": "0px none rgb(32, 32, 32)",
+    "boxShadow": "none",
+    "linkCount": 2,
+    "links": [
+      "MENU",
+      ""
+    ],
+    "ctaCount": 0,
+    "ctaSamples": [],
+    "logoLeft": 80,
+    "maxWidth": "none",
+    "padding": "0px",
+    "linkStyle": {
+      "text": "MENU",
+      "family": "LamboType",
+      "size": "16px",
+      "weight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "transform": "none"
+    }
+  },
+  "buttons": [
+    {
+      "text": "DISCOVER ALL MODELS",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 0)",
+      "border": "",
+      "radius": "0px",
+      "shadow": "none",
+      "height": 72,
+      "padding": "24px 0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "LamboType",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 4
+    },
+    {
+      "text": "",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(0, 0, 0)",
+      "border": "0px none rgb(0, 0, 0)",
+      "radius": "0px",
+      "shadow": "none",
+      "height": 72,
+      "padding": "24px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "LamboType",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 4
+    },
+    {
+      "text": "MENU",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "border": "0px none rgb(255, 255, 255)",
+      "radius": "0px",
+      "shadow": "none",
+      "height": 44,
+      "padding": "8px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "LamboType",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 3
+    },
+    {
+      "text": "EXPLORE THE MODEL",
+      "bg": "rgb(145, 115, 0)",
+      "color": "rgb(255, 255, 255)",
+      "border": "0px none rgb(255, 255, 255)",
+      "radius": "0px",
+      "shadow": "none",
+      "height": 72,
+      "padding": "24px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "LamboType",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 3
+    },
+    {
+      "text": "DISCOVER MORE",
+      "bg": "rgb(255, 192, 0)",
+      "color": "rgb(0, 0, 0)",
+      "border": "0px none rgb(0, 0, 0)",
+      "radius": "0px",
+      "shadow": "color(srgb 0 0 0 / 0.7) 0px 0px 3px 0px",
+      "height": 72,
+      "padding": "24px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "LamboType",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 2
+    },
+    {
+      "text": "Skip to main content",
+      "bg": "rgb(0, 0, 0)",
+      "color": "rgb(255, 255, 255)",
+      "border": "0px none rgb(255, 255, 255)",
+      "radius": "0px",
+      "shadow": "none",
+      "height": 56,
+      "padding": "16px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "LamboType",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 1
+    },
+    {
+      "text": "",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(118, 118, 118)",
+      "border": "0px none rgb(118, 118, 118)",
+      "radius": "0px",
+      "shadow": "none",
+      "height": 72,
+      "padding": "24px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "LamboType",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 1
+    },
+    {
+      "text": "FIND YOUR DEALER",
+      "bg": "rgb(255, 255, 255)",
+      "color": "rgb(0, 0, 0)",
+      "border": "0px none rgb(0, 0, 0)",
+      "radius": "0px",
+      "shadow": "none",
+      "height": 72,
+      "padding": "24px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "LamboType",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 1
+    }
+  ],
+  "input": null,
+  "imagery": {
+    "count": 11,
+    "samples": [
+      {
+        "tag": "img",
+        "w": 1440,
+        "h": 900,
+        "ratio": "1.60",
+        "radius": "0px",
+        "fit": "cover",
+        "alt": "Automobili Lamborghini - Official Website | Lambor",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "video",
+        "w": 1440,
+        "h": 900,
+        "ratio": "1.60",
+        "radius": "0px",
+        "fit": "cover",
+        "alt": "",
+        "frameBg": "rgb(0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 390,
+        "h": 53,
+        "ratio": "7.42",
+        "radius": "0px",
+        "fit": "fill",
+        "alt": "Automobili Lamborghini - Official Website | Lambor",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 900,
+        "h": 260,
+        "ratio": "3.46",
+        "radius": "0px",
+        "fit": "contain",
+        "alt": "Automobili Lamborghini - Official Website | Lambor",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 390,
+        "h": 53,
+        "ratio": "7.42",
+        "radius": "0px",
+        "fit": "fill",
+        "alt": "Automobili Lamborghini - Official Website | Lambor",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 900,
+        "h": 260,
+        "ratio": "3.46",
+        "radius": "0px",
+        "fit": "contain",
+        "alt": "Revuelto SV",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 390,
+        "h": 48,
+        "ratio": "8.13",
+        "radius": "0px",
+        "fit": "fill",
+        "alt": "Automobili Lamborghini - Official Website | Lambor",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 900,
+        "h": 260,
+        "ratio": "3.46",
+        "radius": "0px",
+        "fit": "contain",
+        "alt": "Automobili Lamborghini - Official Website | Lambor",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      }
+    ],
+    "svgIllustrations": 0,
+    "gradients": 1,
+    "blurBlobs": 0
+  },
+  "cards": {
+    "count": 0,
+    "sample": null
+  },
+  "footer": {
+    "height": 1003,
+    "bg": "rgb(0, 0, 0)",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "columns": 11,
+    "columnsTemplate": "none",
+    "linkCount": 26,
+    "largestText": {
+      "text": "Follow us on:",
+      "size": "18px",
+      "weight": "400",
+      "family": "LamboType",
+      "color": "rgb(245, 245, 245)"
+    },
+    "borderTop": "0px none rgb(245, 245, 245)"
+  },
+  "motion": {
+    "libs": [
+      "motion",
+      "swiper"
+    ],
+    "elementsWithTransition": 14,
+    "elementsWithAnimation": 3,
+    "transforms": 23,
+    "stickyElements": 0,
+    "videoCount": 1,
+    "canvasCount": 0,
+    "smoothScroll": "smooth"
+  },
+  "layout": {
+    "pageHeight": 4341,
+    "containerMaxWidths": [
+      [
+        "1320px",
+        17
+      ],
+      [
+        "624px",
+        3
+      ],
+      [
+        "72px",
+        3
+      ],
+      [
+        "390px",
+        3
+      ]
+    ],
+    "radiusRamp": [],
+    "shadows": [
+      "color(srgb 0 0 0 / 0.7) 0px 0px 3px 0px"
+    ],
+    "baseFontSize": "16px"
+  },
+  "scrolledNav": {
+    "height": 104,
+    "top": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "none",
+    "boxShadow": "none",
+    "position": "fixed"
+  },
+  "mobileNav": {
+    "height": 80,
+    "visibleControls": [
+      "Open menu",
+      "Search"
+    ],
+    "hasMenuButton": true
+  },
+  "label": "dna / Lamborghini",
+  "capturedAt": "2026-12-22T09:28:58.914Z"
+}

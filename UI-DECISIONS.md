@@ -856,3 +856,29 @@ that runs out in a pocket is heard.
 **Reduced motion silences the movement, not the sound.** `prefers-reduced-motion` is a
 statement about movement; taking away someone's confirmation because they are sensitive to
 animation would be the wrong reading of it.
+
+
+## The kinetic revamp, 22 Dec 2026 (Path B, all fourteen pillars)
+
+Owner: "revamp the full UI... completely revamped to something amazing and cool and really
+wonderful... add cool animations, transitions and everything that would make it premium."
+Audit first (`design/AUDIT.md`): 88 tracked-capital eyebrows, **zero** scroll-driven motion in
+the repository, equal section weight. The three worlds are kept at the owner's instruction.
+
+| Pillar | Choice | Reference (opened 22 Dec 2026) | What was taken | What was not |
+|---|---|---|---|---|
+| **DNA** | **Lamborghini.com**, "showroom black with one yellow car" | [styles.refero.design/style/c9c5be5a](https://styles.refero.design/style/c9c5be5a-aaa1-4338-9681-8378d2e24fbd), live at [lamborghini.com/en-en](https://www.lamborghini.com/en-en) (`design/refs/dna-lamborghini`) | Three mechanisms: hierarchy by scale at one weight (h1 measured **120px/110px, wght 400, uppercase**); **0px radius everywhere** (action measured **72px tall, 24px padding, no border, no shadow**); and alternating full-bleed dark/light bands section by section, which is the fix for equal section weight | Giallo `#ffc000` - each world keeps its own accent and a fourth would break the one-accent rule. Their mandatory uppercase below 40px - the Floor bans tracked capitals. Their marks, car photography and copy |
+| **Typography** | **Bricolage Grotesque** variable, replacing **Anton** | Google Fonts, OFL, 53KB latin-ext | Three axes: wght 200-800, **width 75-100%**, opsz 12-96. The width axis *is* the concept: the live figure widens as the load increases | Anton had to go regardless - `references/typography.md` bans it. Lamborghini's own fallbacks (Bebas Neue, Barlow) are banned too. **Anybody and Big Shoulders were refused by the registry** - both claimed by sibling apps since the last run |
+| **Navbar** | **Full screen** | navbar.gallery taxonomy | Lamborghini's own: the word MENU beside a rule, opening a full-screen overlay, nothing sitting over the footage. A 2px `scrollYProgress` rule rides the top edge as a detail of it. The registry refused `static` and `progress bar` - both claimed - and this is the more faithful port anyway | No pill, no bar fill over the footage |
+| **Hero** | Full-bleed motion, headline **cropped by the viewport edge**, visible pause control | lamborghini.com/en-en | The crop is deliberate - the reference lets "TEMERARIO SUPER TROFEO" run off the right edge. The pause control is the reduced-motion affordance as premium chrome | Their carousel; one statement, not a rotation |
+| **CTA** | One hard-edged accent block, travelling arrow | cta.gallery + the measured Lamborghini action | 72px / 24px / 0 radius; exactly one primary per viewport | — |
+| **Footer** | **Dark**, carrying a drawn figure | footer.design taxonomy | The floor of the room. Registry forced this: typographic, large type, illustrative, grid, animated, bold and small type were all claimed by sibling apps | A link grid - the figure replaces it |
+| **Motion** | Travel / arrival / one signature | scrolltide.co (`design/refs/motion-scrolltide-*`) | Scroll-linked travel where there was none: **0 → the block chart and the bar are now scroll-driven** | Parallax on everything; nothing animates inside the gym surfaces |
+| **Immersive** | **Laocoon** behaviour, renderer dropped | [getlayers.ai/layer/laocoon](https://www.getlayers.ai/layer/laocoon), **free tier, commercial licence** | "A sculpture you orbit as you scroll" → the bar assembles itself plate by plate as you travel the block | Its WebGL renderer and its shader. The premium prompts stayed redacted and were not worked around |
+| **Icons/Imagery** | Flat line (lucide), existing gym photography | 3dicons.co consulted | Nothing new - the product's own data and photographs are the art | A 3D icon set would fight the photography |
+| **Components** | Written, not pasted | 21st.dev consulted | — | Nothing matched a scroll-assembling barbell; the composition was not bent to fit a component that exists |
+| **Baseline** | Consulted | uupm.cc | z-index and loading-state conventions | Its Inter/Space Grotesk pairings and glassmorphism - banned here |
+| **App screens** | **not used this pass** - the three worlds' app screens are kept at the owner's instruction; the revamp is the chassis, the landing and the motion system | astryx.atmeta.com | — | Beta on React 19 + StyleX: reference only, never a dependency |
+| **Figures** | Plate-maths figure in the footer | hairline.lucasmarkes.com | A pointer-reactive line figure drawn on its rules, vendored not depended on (MIT) | The package - it is pre-1.0 |
+| **Floor & lint** | Floor applied; **88 eyebrows removed**; page shape: photographic | usehallmark.com | No eyebrows, no tracked capitals under 40px, no invented proof, no `transition: all` | `sloplint` **not run - Hallmark is not installed on this machine**; the Floor was walked by hand |
+| **Slop audit** | `design/AUDIT.md`, nine passes | github.com/heydamir/unslop (CC BY 4.0) | Seven signs found with file and line; spacing, colour, icons and copy passed with nothing to report | — |

@@ -41,9 +41,9 @@ new MutationObserver((rs) => {
 
 test("landing renders and links to sign-up", async ({ page }) => {
   await page.goto("/");
-  // The hero is a photograph with the block length carried beneath it as the page's figure,
-  // and the week is still on the page as a table further down.
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Your first block");
+  // The hero is a full-bleed photograph with the headline cropped by the viewport edge, and
+  // the week is still on the page as a table further down.
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Eight weeks");
   await expect(page.getByRole("table").first()).toBeVisible();
   await expect(page.getByRole("link", { name: "Start free" }).first()).toHaveAttribute("href", "/sign-up");
 });

@@ -49,21 +49,33 @@ export function SiteHeader({ signedIn }: { signedIn: boolean }) {
           <Link
             href="/"
             aria-label="Kettleworth home"
-            className="pointer-events-auto inline-flex h-11 items-center gap-2 rounded-full border border-rule bg-surface/90 pl-3.5 pr-4 backdrop-blur-sm transition-colors hover:border-rule-strong"
+            className="pointer-events-auto inline-flex h-11 items-center gap-2 text-fg transition-opacity hover:opacity-70"
           >
             <BrandMark size={14} />
-            <span className="font-display text-sm">kettleworth</span>
+            <span className="font-display text-sm font-semibold">kettleworth</span>
           </Link>
-          <div className="pointer-events-auto flex items-center gap-2">
-            <Button asChild size="sm" className="hidden sm:inline-flex"><Link href={cta.href}>{cta.label}</Link></Button>
+          {/*
+            Lamborghini's own nav anatomy: the mark on one side, the word MENU on the other,
+            and nothing sitting in a bar over the footage. The pill group and its backdrop blur
+            were the Integrated Biosciences port and they fight a system whose first rule is
+            zero radius - DESIGN.md measured the reference's own action at `border-radius: 0`.
+            The call to action is a hard-edged block at the same 44px touch height.
+          */}
+          <div className="pointer-events-auto flex items-center gap-px">
+            <Link
+              href={cta.href}
+              className="hidden h-11 items-center bg-volt px-5 text-sm font-semibold text-volt-fg transition-colors hover:bg-volt/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt sm:inline-flex"
+            >
+              {cta.label}
+            </Link>
             <button
               type="button"
               onClick={() => setOpen(true)}
               aria-expanded={open}
-              aria-label="Menu"
-              className="inline-flex size-11 items-center justify-center rounded-full border border-rule bg-surface/90 backdrop-blur-sm transition-colors hover:border-rule-strong"
+              className="inline-flex h-11 items-center gap-2 border border-rule-strong px-4 text-sm transition-colors hover:border-fg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-volt"
             >
               <Menu className="size-4" strokeWidth={1.75} aria-hidden />
+              <span>Menu</span>
             </button>
           </div>
         </div>

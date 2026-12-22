@@ -1,5 +1,85 @@
 # Kettleworth: DESIGN.md
 
+**Revamp layer added 22 Dec 2026 (Path B).** The three worlds below - Carbon, Arc, Sanctuary -
+keep their palettes and their compositions; the owner asked for them kept. What is new is the
+chassis they all sit in, the display face, and a motion system where there was none. See
+`design/AUDIT.md` for the evidence and `design/CONCEPT.md` for why.
+
+## The chassis: Lamborghini.com
+
+DNA ported from https://styles.refero.design/style/c9c5be5a-aaa1-4338-9681-8378d2e24fbd and
+measured on the live site https://www.lamborghini.com/en-en (`design/refs/dna-lamborghini`).
+
+Three mechanisms taken, and only three:
+
+1. **Hierarchy by scale at one weight.** The reference runs its entire type system at 400 and
+   gets its voice from size contrast alone - 10px labels to 120px display. Measured live: the
+   h1 is **120px on a 110px line-height** (0.917), weight 400, uppercase, white.
+2. **Zero radius, everywhere.** Measured on the primary action: **72px tall, 24px padding,
+   `border-radius: 0px`**, flat fill, no border, no shadow. Separation comes from surface
+   colour, never from elevation.
+3. **Alternating full-bleed bands.** The reference alternates dark canvases (where photography
+   and video dominate) with light editorial surfaces, section by section. This is the fix for
+   the "equal section weight" sign in the audit: Kettleworth is dark everywhere today, so
+   every band weighs the same and nothing is a climax.
+
+| Token | Value | Role |
+|---|---|---|
+| `--kw-band-dark` | `#0d0f10` | Full-bleed band: photography, the bar, the live number |
+| `--kw-band-light` | `#f2f0ec` | Bone band: the editorial surfaces, the method, the proof |
+| `--kw-band-light-ink` | `#16191a` | Type on the bone band |
+| `--kw-rule` | `#2c3133` | Hairline on dark |
+| `--kw-rule-light` | `#d6d2ca` | Hairline on bone |
+
+**What was not taken:** the Giallo yellow (`#ffc000`) - each world keeps its own accent, and a
+fourth would break the one-accent rule. Nor the mandatory uppercase at 16px and above: the
+Floor bans tracked-capital labels and the audit counted 88 of them, so uppercase stays at
+display scale (>= 40px) and dies everywhere else. Nor their marks, car photography or copy.
+
+## Display face: Bricolage Grotesque
+
+`apps/web/app/fonts/bricolage-variable.woff2`, 53KB latin-ext, OFL, from Google Fonts.
+Replaces **Anton**, which the skill's typography reference now bans outright ("so overused
+they are now invisible") - so Arc's face had to change whatever else happened.
+
+Bricolage Grotesque is variable on three axes: **weight 200-800, width (`font-stretch`)
+75%-100%, and optical size 12-96**. The width axis is the reason it was chosen over any static
+condensed face. Two earlier picks - Anybody and Big Shoulders Display - were **refused by the
+portfolio registry**, which had handed both to sibling apps since the last run; that gate is
+the reason this app does not look like the other thirty. The concept's one
+memorable idea is *the numbers move in front of you*, and a figure whose letterforms widen as
+the load increases is that idea expressed in the type itself rather than decorated onto it.
+
+| Role | Setting |
+|---|---|
+| Display, hero | 120px / 110px / wght 700 / wdth 100% / uppercase / tracking -0.01em |
+| Display, section | 56px / 54px / wght 700 / wdth 100% / uppercase |
+| The live figure | 96-180px / wght 800 / **wdth driven by load, 76% at the lightest set to 100% at the heaviest** |
+| Everything below 40px | Geist, sentence case, no tracking. Bricolage never appears small |
+
+Geist stays as the text face and Geist Mono as the counter face; both were already right and
+neither is on the ban list.
+
+## Motion: the system that did not exist
+
+The audit found `useScroll` / `useTransform` / `scrollYProgress` at **0 occurrences** in the
+repository. Every one of the 28 files importing `motion/react` was an entrance fade.
+
+| Layer | Behaviour | Budget |
+|---|---|---|
+| **Travel** | Scroll-linked. The block chart redraws week by week as it crosses the viewport; the bar gains a plate per week | One `useScroll` per section, transform/opacity only |
+| **Arrival** | Section reveal, 420ms, `--ease-out-quart`, 40px rise, stagger 60ms | Existing `fade-up` |
+| **The signature** | The bar assembles itself: scroll the block and plates slide onto it at the weight actually prescribed. Ported from getlayers **Laocoon** (free tier, commercial licence) - its behaviour is "a sculpture you orbit as you scroll". Renderer dropped: no WebGL dependency, real photography and transforms instead | Poster is the LCP; paused off-screen; static at reduced motion |
+| **In the gym** | Nothing. No motion may cost a tap, delay a number or move a touch target | Hard rule |
+
+`useReducedMotion()` gates every one, and the hero carries a **visible pause control**, taken
+from the reference, which is the accessible affordance done as premium chrome rather than a
+media query nobody can see.
+
+---
+
+## The three worlds (unchanged, 27 Oct 2026)
+
 **Rewritten 27 Oct 2026.** Path B full revamp. The owner judged the previous direction wrong
 ("the direction is wrong, redesign it completely"), so this replaces the teenage engineering
 system entirely: new DNA, new typefaces, new ground, new composition. See `design/CONCEPT.md`

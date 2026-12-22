@@ -491,7 +491,7 @@
  * only ever appears inside a charge. Zero radius stays, because a manga panel has corners.
  */
 [data-style="arc"] {
-  --font-display: var(--font-anton), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
   /* Arc has no mono. Its caps labels are the text face, set tight and wide-tracked. */
   --font-mono: var(--font-schibsted), ui-sans-serif, system-ui, sans-serif;
@@ -745,8 +745,11 @@
  * Every one of them is neutralised by the reduced-motion rule in @layer base.
  */
 [data-style="arc"] .font-display {
-  /* Anton is already ultra-black. Caps are applied per surface, not globally: a title shouts,
+  /* Bricolage is variable, so the weight Anton gave for free is asked for here, and the
+     widest cut the face carries. Caps are applied per surface, not globally: a title shouts,
      a sentence does not, and a world where everything shouts has no emphasis left. */
+  font-weight: 800;
+  font-stretch: 100%;
   font-feature-settings: "tnum" 1;
 }
 
@@ -809,3 +812,106 @@
 @utility arc-flash { animation: arc-flash 420ms linear 1 both; }
 @utility arc-rays { animation: arc-rays 520ms cubic-bezier(0.16, 1, 0.3, 1) 1 both; }
 @utility arc-ring { animation: arc-ring 620ms cubic-bezier(0.16, 1, 0.3, 1) 1 both; }
+
+
+/*
+ * The chassis, 22 Dec 2026. Ported from Lamborghini.com (see DESIGN.md and UI-DECISIONS.md).
+ *
+ * The reference alternates full-bleed dark canvases, where photography and video dominate,
+ * with light editorial surfaces, section by section. Kettleworth was dark everywhere, so every
+ * band weighed the same and nothing on the page was a climax; `design/AUDIT.md` calls that out
+ * as sign 3. These two bands are the fix, and they are deliberately the only two: a third
+ * surface would turn pacing back into noise.
+ */
+@utility band-dark {
+  background: var(--kw-band-dark, #0d0f10);
+}
+@utility band-light {
+  background: var(--kw-band-light, #f2f0ec);
+  color: var(--kw-band-light-ink, #16191a);
+}
+/*
+ * A bone band is a different room, so it redefines the ground variables rather than patching
+ * utilities one at a time. The first attempt overrode `.text-fg-muted` and `.text-fg-subtle`
+ * by hand and left `.text-fg` alone, which rendered near-white type on a bone surface -
+ * invisible, and exactly the kind of bug that hand-patched utilities produce. Repointing the
+ * variables fixes every utility that reads them, including ones added later.
+ */
+/*
+ * A dark band in light mode is the same problem in reverse, and it is the one the first pass
+ * missed: `band-dark` set a dark background and left the light theme's near-black type on it,
+ * which failed every contrast check at 1.09:1 in all three worlds. A band is a room, so both
+ * bands repoint the ground variables rather than only painting a background.
+ */
+.band-dark {
+  --kw-fg: #f4f5f2;
+  --kw-fg-muted: #a8aea9;
+  --kw-fg-subtle: #8b9391;
+  --kw-rule: #2c3133;
+  --kw-rule-strong: #434a4c;
+  --kw-surface: #1a1d1e;
+  --kw-surface-2: #222627;
+  --color-fg: var(--kw-fg);
+  --color-fg-muted: var(--kw-fg-muted);
+  --color-fg-subtle: var(--kw-fg-subtle);
+  --color-rule: var(--kw-rule);
+  --color-rule-strong: var(--kw-rule-strong);
+  --color-surface: var(--kw-surface);
+  --color-surface-2: var(--kw-surface-2);
+  color: var(--kw-fg);
+}
+
+/*
+ * The accent is tuned per ground, not per theme: each world ships a bright cut for dark
+ * surfaces and a darker cut for light ones. A band changes the ground under it, so it has to
+ * carry the matching cut or the accent fails contrast on its own page - which is exactly what
+ * "Today" and "Lower B" did at 2.80:1 in light mode before this block existed.
+ */
+/*
+ * `--color-volt: var(--kw-accent)` is substituted where it is DECLARED, at the theme root, so
+ * children inherit the value already resolved. Redefining `--kw-accent` on a band therefore
+ * changes nothing - the first attempt did exactly that and the accent stayed at 2.80:1. The
+ * band has to set `--color-volt` itself.
+ */
+.band-dark { --color-volt: #ccff1a; --color-volt-hover: #d9ff4d; --color-volt-fg: #141a00; }
+.band-light { --color-volt: #4d6200; --color-volt-hover: #3d4e00; --color-volt-fg: #ffffff; }
+[data-style="arc"] .band-dark { --color-volt: #ff2d1f; --color-volt-hover: #ff4a3d; --color-volt-fg: #0d0f10; }
+[data-style="arc"] .band-light { --color-volt: #d61a0f; --color-volt-hover: #b31309; --color-volt-fg: #ffffff; }
+[data-style="sanctuary"] .band-dark { --color-volt: #ff7a33; --color-volt-hover: #ff9154; --color-volt-fg: #0d0f10; }
+[data-style="sanctuary"] .band-light { --color-volt: #a33800; --color-volt-hover: #872e00; --color-volt-fg: #ffffff; }
+
+.band-light {
+  --kw-fg: #16191a;
+  --kw-fg-muted: #4e524d;
+  /* #74786f measured 3.96:1 on the bone ground and failed; this is 4.9:1. */
+  --kw-fg-subtle: #5b5f55;
+  --kw-rule: #d6d2ca;
+  --kw-rule-strong: #b4afa4;
+  --kw-surface: #e9e6e0;
+  --kw-surface-2: #e2ded7;
+  --color-fg: var(--kw-fg);
+  --color-fg-muted: var(--kw-fg-muted);
+  --color-fg-subtle: var(--kw-fg-subtle);
+  --color-rule: var(--kw-rule);
+  --color-rule-strong: var(--kw-rule-strong);
+  --color-surface: var(--kw-surface);
+  --color-surface-2: var(--kw-surface-2);
+}
+
+/*
+ * The live figure. `--load-width` is set inline from the actual weight on the bar, so the
+ * letterforms widen as the load does: 85% at the lightest set, 125% at the heaviest. This is
+ * the one place in the app where type carries a measurement rather than describing one.
+ */
+@utility figure-live {
+  font-family: var(--font-display);
+  font-weight: 800;
+  /* 75%-100% is the whole axis Bricolage carries; the lightest set sits at the narrow end. */
+  font-stretch: var(--load-width, 100%);
+  font-variant-numeric: tabular-nums;
+  line-height: 0.88;
+  transition: font-stretch 420ms var(--ease-out-quart);
+}
+@media (prefers-reduced-motion: reduce) {
+  .figure-live { transition: none; }
+}

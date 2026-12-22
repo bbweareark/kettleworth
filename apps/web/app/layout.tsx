@@ -47,11 +47,25 @@ const geistMono = localFont({
  * Young Serif for a grotesque when it moved from a gallery wall to poured concrete. All OFL,
  * all latin subsets.
  */
-const anton = localFont({
-  src: "./fonts/anton.woff2",
-  variable: "--font-anton",
+/*
+ * Bricolage Grotesque replaces Anton, 22 Dec 2026.
+ *
+ * Anton had to go on its own merits: `references/typography.md` bans it outright, with Bebas
+ * Neue and Oswald, as a face so overused it has stopped carrying tone. Its replacement was
+ * chosen for one property nothing static has - Bricolage is variable on **width** as well as
+ * weight (`font-stretch: 75%-100%`, `font-weight: 200-800`, plus an optical size axis). The
+ * concept's whole idea is that the numbers move in front of you, and a figure whose
+ * letterforms widen as the load increases is that idea carried in the type rather than
+ * decorated onto it. 53KB, latin-ext, OFL.
+ *
+ * The first two picks here were refused by the portfolio registry - Anybody and Big Shoulders
+ * were both claimed by sibling apps between this run and the last. That is the gate working.
+ */
+const bricolage = localFont({
+  src: "./fonts/bricolage-variable.woff2",
+  variable: "--font-bricolage",
   display: "swap",
-  weight: "400",
+  weight: "100 900",
 });
 const schibsted = localFont({
   src: "./fonts/schibsted-grotesk-variable.woff2",
@@ -89,7 +103,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
    */
   const style = STYLES.includes(jar.get("kw-style")?.value as Style) ? (jar.get("kw-style")!.value as Style) : "carbon";
   return (
-    <html lang="en" data-theme={theme} data-style={style} suppressHydrationWarning className={`${sora.variable} ${geist.variable} ${geistMono.variable} ${anton.variable} ${schibsted.variable} ${familjen.variable}`}>
+    <html lang="en" data-theme={theme} data-style={style} suppressHydrationWarning className={`${sora.variable} ${geist.variable} ${geistMono.variable} ${bricolage.variable} ${schibsted.variable} ${familjen.variable}`}>
       <body className="min-h-dvh bg-bg text-fg">
         <TooltipProvider>{children}</TooltipProvider>
         <Toaster position="top-center" toastOptions={{ className: "!bg-bg-elevated !border-rule !text-fg !shadow-pop !" }} />

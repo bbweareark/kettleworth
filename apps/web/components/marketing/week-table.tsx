@@ -30,7 +30,7 @@ export function WeekTable({ className }: { className?: string }) {
             <th
               key={h}
               scope="col"
-              className={cn("meta pb-2 font-medium", i === 0 && "w-14", i >= 3 && "text-right", i === 2 && "hidden sm:table-cell")}
+              className={cn("pb-2 text-[13px] font-normal text-fg-subtle", i === 0 && "w-14", i >= 3 && "text-right", i === 2 && "hidden sm:table-cell")}
             >
               {h}
             </th>
@@ -47,11 +47,11 @@ export function WeekTable({ className }: { className?: string }) {
               r.state === "now" && "text-fg",
             )}
           >
-            <td className="py-3 pr-3 text-meta uppercase tracking-label text-fg-subtle">{r.day}</td>
+            <td className="py-3 pr-3 text-[13px] text-fg-subtle">{r.day}</td>
             <td className="py-3 pr-3">
               <span className={cn("font-display text-lg", r.state === "now" && "text-volt")}>{r.name}</span>
-              {r.state === "now" && <span className="meta ml-2 text-volt">Today</span>}
-              {r.state === "done" && <span className="meta ml-2 text-fg">Done</span>}
+              {r.state === "now" && <span className="ml-2 text-[13px] text-volt">Today</span>}
+              {r.state === "done" && <span className="ml-2 text-[13px] text-fg-subtle">Done</span>}
             </td>
             <td className="hidden py-3 pr-3 text-sm text-fg-muted sm:table-cell">{r.focus}</td>
             <td className="py-3 pl-3 text-right text-sm tabular">{r.sets}</td>

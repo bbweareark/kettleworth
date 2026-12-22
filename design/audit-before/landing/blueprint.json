@@ -1,0 +1,495 @@
+{
+  "title": "Kettleworth",
+  "url": "http://localhost:3100/",
+  "fonts": [
+    [
+      "geist",
+      147
+    ],
+    [
+      "sora",
+      45
+    ],
+    [
+      "geistMono",
+      29
+    ]
+  ],
+  "type": {
+    "h1": {
+      "text": "YOUR FIRST BLOCK",
+      "family": "geistMono",
+      "size": "11px",
+      "weight": "400",
+      "lineHeight": "13.2px",
+      "letterSpacing": "0.88px",
+      "color": "rgb(134, 134, 139)",
+      "transform": "uppercase"
+    },
+    "h2": {
+      "text": "This is the week. Nothing else is.",
+      "family": "sora",
+      "size": "36px",
+      "weight": "400",
+      "lineHeight": "41.4px",
+      "letterSpacing": "-0.54px",
+      "color": "rgb(245, 245, 247)",
+      "transform": "none"
+    },
+    "h3": {
+      "text": "It reads the set you just logged",
+      "family": "sora",
+      "size": "27px",
+      "weight": "400",
+      "lineHeight": "32.4px",
+      "letterSpacing": "-0.405px",
+      "color": "rgb(245, 245, 247)",
+      "transform": "none"
+    },
+    "body": {
+      "text": "ADAPTIVE STRENGTH TRAINING",
+      "family": "geistMono",
+      "size": "11px",
+      "weight": "400",
+      "lineHeight": "13.2px",
+      "letterSpacing": "0.88px",
+      "color": "rgb(134, 134, 139)",
+      "transform": "uppercase"
+    },
+    "small": null,
+    "link": {
+      "text": "Method",
+      "family": "geist",
+      "size": "15px",
+      "weight": "400",
+      "lineHeight": "21px",
+      "letterSpacing": "normal",
+      "color": "rgb(180, 180, 186)",
+      "transform": "none"
+    }
+  },
+  "palette": [
+    [
+      "border rgb(51, 51, 54)",
+      217
+    ],
+    [
+      "fg rgb(245, 245, 247)",
+      128
+    ],
+    [
+      "fg rgb(134, 134, 139)",
+      65
+    ],
+    [
+      "fg rgb(180, 180, 186)",
+      21
+    ],
+    [
+      "bg oklab(0.621656 0.00209722 -0.00711751 / 0.35)",
+      6
+    ],
+    [
+      "bg rgb(204, 255, 26)",
+      5
+    ],
+    [
+      "fg rgb(204, 255, 26)",
+      4
+    ],
+    [
+      "border rgb(110, 110, 115)",
+      4
+    ],
+    [
+      "fg rgb(22, 25, 26)",
+      3
+    ],
+    [
+      "bg oklab(0.163757 0.00000747293 0.00000327826 / 0.9)",
+      2
+    ],
+    [
+      "bg rgb(51, 51, 54)",
+      2
+    ],
+    [
+      "bg rgb(110, 110, 115)",
+      1
+    ]
+  ],
+  "bodyBg": "rgb(0, 0, 0)",
+  "htmlBg": "rgb(0, 0, 0)",
+  "sections": [
+    {
+      "top": 0,
+      "height": 951,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": "YOUR FIRST BLOCK",
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "8px",
+        "children": 2
+      },
+      "imageCount": 1
+    },
+    {
+      "top": 951,
+      "height": 511,
+      "paddingTop": "56px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "1200px",
+      "heading": "This is the week. Nothing else is.",
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "4px 24px",
+        "children": 2
+      },
+      "imageCount": 0
+    },
+    {
+      "top": 1518,
+      "height": 343,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "normal",
+        "children": 2
+      },
+      "imageCount": 0
+    },
+    {
+      "top": 1519,
+      "height": 341,
+      "paddingTop": "56px",
+      "paddingBottom": "56px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "1200px",
+      "heading": null,
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "normal",
+        "children": 2
+      },
+      "imageCount": 0
+    },
+    {
+      "top": 1860,
+      "height": 653,
+      "paddingTop": "56px",
+      "paddingBottom": "56px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "1200px",
+      "heading": "HOW IT DECIDES",
+      "layout": {
+        "display": "grid",
+        "columns": "64px 320px 704px",
+        "gap": "8px 32px",
+        "children": 3
+      },
+      "imageCount": 0
+    },
+    {
+      "top": 2514,
+      "height": 589,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": {
+        "display": "grid",
+        "columns": "704px 416px",
+        "gap": "32px",
+        "children": 2
+      },
+      "imageCount": 1
+    },
+    {
+      "top": 2515,
+      "height": 588,
+      "paddingTop": "56px",
+      "paddingBottom": "56px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "1200px",
+      "heading": null,
+      "layout": {
+        "display": "grid",
+        "columns": "224px 224px 224px",
+        "gap": "16px",
+        "children": 3
+      },
+      "imageCount": 1
+    },
+    {
+      "top": 3103,
+      "height": 287,
+      "paddingTop": "56px",
+      "paddingBottom": "56px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "1200px",
+      "heading": "Twenty questions, then an eight-week block.",
+      "layout": {
+        "display": "grid",
+        "columns": "786.359px 333.641px",
+        "gap": "32px",
+        "children": 2
+      },
+      "imageCount": 0
+    },
+    {
+      "top": 3447,
+      "height": 315,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "40px",
+        "children": 2
+      },
+      "imageCount": 1
+    }
+  ],
+  "nav": {
+    "position": "static",
+    "top": 3527,
+    "height": 58,
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "none",
+    "borderBottom": "0px solid rgb(51, 51, 54)",
+    "boxShadow": "none",
+    "linkCount": 6,
+    "links": [
+      "Method",
+      "Library",
+      "Start free",
+      "Sign in",
+      "Privacy",
+      "Terms"
+    ],
+    "ctaCount": 0,
+    "ctaSamples": [],
+    "logoLeft": null,
+    "maxWidth": "none",
+    "padding": "0px",
+    "linkStyle": {
+      "text": "Method",
+      "family": "geist",
+      "size": "15px",
+      "weight": "400",
+      "lineHeight": "21px",
+      "letterSpacing": "normal",
+      "color": "rgb(180, 180, 186)",
+      "transform": "none"
+    }
+  },
+  "buttons": [
+    {
+      "text": "Start free",
+      "bg": "rgb(204, 255, 26)",
+      "color": "rgb(22, 25, 26)",
+      "border": "0px solid rgb(51, 51, 54)",
+      "radius": "9999px",
+      "shadow": "none",
+      "height": 40,
+      "padding": "0px 16px",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "family": "geist",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 3
+    },
+    {
+      "text": "kettleworth",
+      "bg": "oklab(0.163757 0.00000747293 0.00000327826 / 0.9)",
+      "color": "rgb(245, 245, 247)",
+      "border": "1px solid rgb(51, 51, 54)",
+      "radius": "9999px",
+      "shadow": "none",
+      "height": 44,
+      "padding": "0px 16px 0px 14px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "family": "geist",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 2
+    },
+    {
+      "text": "Browse the library",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(245, 245, 247)",
+      "border": "1px solid rgb(110, 110, 115)",
+      "radius": "9999px",
+      "shadow": "none",
+      "height": 56,
+      "padding": "0px 32px",
+      "fontSize": "17px",
+      "fontWeight": "500",
+      "family": "geist",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 2
+    }
+  ],
+  "input": null,
+  "imagery": {
+    "count": 4,
+    "samples": [
+      {
+        "tag": "picture",
+        "w": 1440,
+        "h": 600,
+        "ratio": "2.40",
+        "radius": "0px",
+        "fit": "fill",
+        "alt": "",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 1440,
+        "h": 600,
+        "ratio": "2.40",
+        "radius": "0px",
+        "fit": "cover",
+        "alt": "",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "picture",
+        "w": 416,
+        "h": 416,
+        "ratio": "1.00",
+        "radius": "0px",
+        "fit": "fill",
+        "alt": "",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 416,
+        "h": 416,
+        "ratio": "1.00",
+        "radius": "18px",
+        "fit": "cover",
+        "alt": "Chalked hands gripping a loaded barbell",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      }
+    ],
+    "svgIllustrations": 0,
+    "gradients": 1,
+    "blurBlobs": 0
+  },
+  "cards": {
+    "count": 0,
+    "sample": null
+  },
+  "footer": {
+    "height": 315,
+    "bg": "rgba(0, 0, 0, 0)",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "columns": 6,
+    "columnsTemplate": "64.9844px 64.9844px 64.9844px",
+    "linkCount": 6,
+    "largestText": {
+      "text": "kettleworth",
+      "size": "52px",
+      "weight": "400",
+      "family": "sora",
+      "color": "rgb(245, 245, 247)"
+    },
+    "borderTop": "0px solid rgb(51, 51, 54)"
+  },
+  "motion": {
+    "libs": [
+      "framer",
+      "motion",
+      "three"
+    ],
+    "elementsWithTransition": 15,
+    "elementsWithAnimation": 0,
+    "transforms": 1,
+    "stickyElements": 0,
+    "videoCount": 0,
+    "canvasCount": 0,
+    "smoothScroll": "auto"
+  },
+  "layout": {
+    "pageHeight": 3762,
+    "containerMaxWidths": [
+      [
+        "1200px",
+        9
+      ],
+      [
+        "698.802px",
+        6
+      ],
+      [
+        "616.59px",
+        2
+      ],
+      [
+        "534.378px",
+        1
+      ]
+    ],
+    "radiusRamp": [
+      [
+        "9999px",
+        7
+      ],
+      [
+        "18px",
+        1
+      ]
+    ],
+    "shadows": [],
+    "baseFontSize": "16px"
+  },
+  "scrolledNav": {
+    "height": 58,
+    "top": 2661,
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "none",
+    "boxShadow": "none",
+    "position": "static"
+  },
+  "mobileNav": {
+    "height": 92,
+    "visibleControls": [
+      "Method",
+      "Library",
+      "Start free",
+      "Sign in",
+      "Privacy",
+      "Terms"
+    ],
+    "hasMenuButton": false
+  },
+  "label": "BEFORE / kettleworth landing",
+  "capturedAt": "2026-12-22T09:26:20.245Z"
+}
