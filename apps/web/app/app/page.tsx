@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import { ArrowRight, ArrowUpRight, Play, Sparkles } from "lucide-react";
-import { Button, CoachPulse, Readout, ReadoutRow, type PulseItem } from "@kettleworth/ui";
+import { Button, CoachPulse, Readout, ReadoutRow, type PulseItem, Sparkline } from "@kettleworth/ui";
 import { requireUser } from "@/lib/session";
 import { getProfile, getActiveProgramme, todayState, sessionSummary, upcomingSessions, getReadiness, getProgress, ensureNutritionPlan, connectedProviders, activitiesForDay, getSessionDetail, hasUnreadLetter, listPhotos, runWeeklyAdaptation, currentWeekState, questBoard, diversifyProgramme } from "@kettleworth/api";
 import { kgToLb, ritualNudges, pastDayLabel, describeTarget } from "@kettleworth/core";
@@ -67,12 +67,32 @@ export default async function Today() {
   const weekLoad = w(progress.tonnageThisWeek);
   const lastWeek = progress.tonnageLastWeek ? w(progress.tonnageLastWeek) : 0;
   const pct = lastWeek ? Math.round(((weekLoad - lastWeek) / lastWeek) * 100) : null;
-  const second =
+  /*
+   * The comparison, and - when there is enough real history for one - the shape of it.
+   *
+   * Astryx's dashboard template (pillar 11) sets a statistic as label, figure, delta and a
+   * sparkline over a stated period, because a figure alone says what and never whether that
+   * is good. The delta was already here as a sentence; the series is what the screen was
+   * missing. `weeklyTonnage` is the account's own ISO-week history, so nothing is drawn that
+   * was not lifted - a sparkline is a claim about the past, and inventing one would be
+   * inventing proof, which the Floor forbids outright.
+   */
+  const weekSeries = progress.weeklyTonnage.slice(-12).map((r) => w(r.kg));
+  const secondText =
     pct != null
       ? `${pct >= 0 ? "+" : ""}${pct}% on last week.`
       : weekLoad > 0
         ? "First week on the board."
         : "Nothing lifted yet this week.";
+  const second =
+    weekSeries.length >= 2 ? (
+      <span className="flex flex-wrap items-center gap-x-4 gap-y-1">
+        <span>{secondText}</span>
+        <Sparkline points={weekSeries} tone="signal" label={`Load lifted over the last ${weekSeries.length} weeks`} />
+      </span>
+    ) : (
+      secondText
+    );
 
   // The photograph: today's session when there is one, otherwise the week's own ground.
   const art = today ? sessionArt(today.name, rec.profile.sex) : state.kind === "done" ? genderedArt("progress", rec.profile.sex) : ART.programme;

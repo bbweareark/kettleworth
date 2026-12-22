@@ -31,7 +31,7 @@ export function TrendChart({ points, units, className }: { points: { date: strin
   return (
     <figure className={cn("p-3 border border-rule", className)}>
       <figcaption className="mb-2 flex items-baseline justify-between gap-2 px-1">
-        <span className="text-2xs uppercase tracking-label text-fg-subtle">Estimated max</span>
+        <span className="text-2xs  text-fg-subtle">Estimated max</span>
         <span className={cn("text-xs tabular", change >= 0 ? "text-fg" : "text-volt")}>{change >= 0 ? "+" : "\u2212"}{Math.abs(Math.round(change * 10) / 10)} {unit} over {points.length} sessions</span>
       </figcaption>
       <div className="flex gap-2">

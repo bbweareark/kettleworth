@@ -427,3 +427,16 @@ otherwise. The "before" column is what the audit found.
 | **How it decides** | Four numbered rows on dark, all equal weight | Lamborghini's **alternating band**: this one flips to the bone surface `#f2f0ec` | First light band on the page. 80px section gap, ink `#16191a`, hairline `#d6d2ca`. The contrast with the dark bands either side is the pacing |
 | **The statement** | Big type left, photo right, then a 3-up stat row with "every" as a stat | Kept the type/photo split; the 3-up row is **deleted** - "every" is a word doing a number's job | Two measured facts inline in the paragraph, not three cards |
 | **Footer** | Typographic, giant wordmark, link columns | footer.design **dark** + a pillar-12 **Hairline figure**: the plate-maths drawn as a line figure | The figure is the product's own mechanism (`platesPerSide`), pointer-reactive on desktop, static on touch and at reduced motion |
+
+## The app screens, 22 Dec 2026
+
+The landing was the first half. These are the fourteen routes behind the login, and the
+reference for them is **not** a marketing gallery - pillar 11, Astryx's dashboard template
+(`design/refs/appscreens-astryx`), which is the anatomy of a working screen.
+
+| Surface | Before | Replicates | Measured target |
+|---|---|---|---|
+| **Every label in the app** | `meta` and `eyebrow` were identical - mono, uppercase, `letter-spacing: 0.08em` (0.14em in Arc) - at **158 call sites** | Astryx sets every label in its dashboard sentence case, small and quiet, in the text face: "Active users", "Monthly Visitors", "Last 30 days vs Previous" | 13px / 1.25 / `letter-spacing: 0` / `text-transform: none` / `--font-sans`, changed **once at the token** rather than at 158 call sites. 23 further sites applied `tracking-label` inline and were swept separately |
+| **Uppercase, where it survives** | Everywhere, at every size | — | Display-face **titles** only. The rule is the job the type is doing, not its size: Arc's title cards and coach callouts keep their caps because that is a manga panel's grammar and the owner kept that world; labels lose them everywhere |
+| **The week's load** (Today head) | Figure, unit, and a sentence of comparison | Astryx's statistic anatomy: **label, figure, delta with direction, sparkline over a stated period** | The sentence stays and gains the shape: a sparkline of the account's own `weeklyTonnage`, last 12 ISO weeks. It renders **only when two or more real weeks exist** - a sparkline is a claim about history and the Floor forbids inventing one |
+| **The session player** | Pill keypad, large targets, one accent | Deliberately **not** restyled | The concept's hard rule: no motion may cost a tap, delay a number or move a touch target. The in-gym screen keeps its radius, its targets and its behaviour exactly |

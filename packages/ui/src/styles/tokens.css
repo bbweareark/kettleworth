@@ -402,21 +402,40 @@
 }
 
 /* The small uppercase label that names a figure. The reference uses mono for exactly this. */
+/*
+ * The label, rewritten 22 Dec 2026.
+ *
+ * These two utilities were identical - mono, uppercase, `letter-spacing: 0.08em` (0.14em in
+ * Arc) - and between them they appeared at **158 call sites**. That is the single habit
+ * `design/AUDIT.md` names first and the Hallmark Floor bans outright: a tracked-capital label
+ * above every block of content, which reads as a template the moment you have seen three of
+ * them.
+ *
+ * Changing it here rather than at 158 call sites is deliberate, and it is the token-first
+ * refactor `references/retrofit-existing-ui.md` prescribes: one definition, one diff to
+ * review, and no screen left behind because somebody missed it in a sweep. Astryx's dashboard
+ * template (pillar 11, `design/refs/appscreens-astryx`) sets every one of its labels this way
+ * - "Active users", "Monthly Visitors", "Last 30 days vs Previous" - sentence case, small,
+ * quiet, in the text face.
+ *
+ * `uppercase` survives in exactly one place in this system: display type at 40px and above,
+ * where it is architecture rather than decoration. See DESIGN.md.
+ */
 @utility meta {
-  font-family: var(--font-mono);
-  font-size: var(--text-meta);
-  line-height: 1.2;
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--color-fg-subtle);
 }
 
 @utility eyebrow {
-  font-family: var(--font-mono);
-  font-size: var(--text-meta);
-  line-height: 1.2;
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  letter-spacing: 0;
+  text-transform: none;
   color: var(--color-fg-subtle);
 }
 

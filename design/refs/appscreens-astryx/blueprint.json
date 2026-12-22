@@ -1,0 +1,543 @@
+{
+  "title": "Templates · Astryx",
+  "url": "https://astryx.atmeta.com/templates",
+  "fonts": [
+    [
+      "Figtree",
+      4261
+    ],
+    [
+      "ui-monospace",
+      131
+    ],
+    [
+      "Anton",
+      1
+    ]
+  ],
+  "type": {
+    "h1": {
+      "text": "Templates",
+      "family": "Figtree",
+      "size": "42px",
+      "weight": "600",
+      "lineHeight": "52.0002px",
+      "letterSpacing": "normal",
+      "color": "rgb(21, 17, 12)",
+      "transform": "none"
+    },
+    "h2": {
+      "text": "Overview",
+      "family": "Figtree",
+      "size": "20px",
+      "weight": "600",
+      "lineHeight": "28px",
+      "letterSpacing": "normal",
+      "color": "rgb(0, 0, 0)",
+      "transform": "none"
+    },
+    "h3": {
+      "text": "AI Chat Conversation",
+      "family": "Figtree",
+      "size": "17px",
+      "weight": "600",
+      "lineHeight": "24.0006px",
+      "letterSpacing": "normal",
+      "color": "rgb(255, 255, 255)",
+      "transform": "none"
+    },
+    "body": null,
+    "small": null,
+    "link": {
+      "text": "",
+      "family": "Figtree",
+      "size": "14px",
+      "weight": "400",
+      "lineHeight": "20.0004px",
+      "letterSpacing": "normal",
+      "color": "rgb(21, 17, 12)",
+      "transform": "none"
+    }
+  },
+  "palette": [
+    [
+      "fg rgb(0, 0, 0)",
+      2357
+    ],
+    [
+      "border rgb(0, 0, 0)",
+      2264
+    ],
+    [
+      "fg rgb(255, 255, 255)",
+      725
+    ],
+    [
+      "border rgb(255, 255, 255)",
+      724
+    ],
+    [
+      "fg rgb(21, 17, 12)",
+      449
+    ],
+    [
+      "border rgb(21, 17, 12)",
+      396
+    ],
+    [
+      "fg rgb(71, 71, 71)",
+      381
+    ],
+    [
+      "border rgb(71, 71, 71)",
+      378
+    ],
+    [
+      "bg rgb(255, 255, 255)",
+      232
+    ],
+    [
+      "fg rgb(106, 106, 106)",
+      189
+    ],
+    [
+      "border rgb(106, 106, 106)",
+      183
+    ],
+    [
+      "bg rgba(223, 226, 229, 0.2)",
+      106
+    ],
+    [
+      "fg rgb(17, 17, 17)",
+      74
+    ],
+    [
+      "border rgb(17, 17, 17)",
+      74
+    ],
+    [
+      "border rgb(212, 212, 212)",
+      58
+    ],
+    [
+      "fg rgb(27, 27, 27)",
+      56
+    ],
+    [
+      "border rgb(27, 27, 27)",
+      55
+    ],
+    [
+      "border rgba(5, 54, 89, 0.098)",
+      53
+    ],
+    [
+      "bg color(srgb 0 0 0 / 0.78)",
+      53
+    ],
+    [
+      "fg rgb(47, 125, 51)",
+      48
+    ]
+  ],
+  "bodyBg": "rgba(0, 0, 0, 0)",
+  "htmlBg": "rgba(0, 0, 0, 0)",
+  "sections": [
+    {
+      "top": 96,
+      "height": 5686,
+      "paddingTop": "24px",
+      "paddingBottom": "24px",
+      "bg": "rgb(255, 255, 255)",
+      "maxWidth": "none",
+      "heading": "Templates",
+      "layout": {
+        "display": "flex",
+        "columns": "none",
+        "gap": "40px",
+        "children": 2
+      },
+      "imageCount": 274
+    },
+    {
+      "top": 315,
+      "height": 261,
+      "paddingTop": "24px",
+      "paddingBottom": "24px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": "JWT Token Refresh: Design & Rollout",
+      "layout": null,
+      "imageCount": 0
+    },
+    {
+      "top": 602,
+      "height": 279,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgb(255, 255, 255)",
+      "maxWidth": "none",
+      "heading": "Canvas editor",
+      "layout": null,
+      "imageCount": 110
+    },
+    {
+      "top": 616,
+      "height": 265,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgb(241, 241, 241)",
+      "maxWidth": "none",
+      "heading": "A WEEKEND IN SALZBURG",
+      "layout": null,
+      "imageCount": 8
+    },
+    {
+      "top": 783,
+      "height": 194,
+      "paddingTop": "12px",
+      "paddingBottom": "12px",
+      "bg": "rgb(255, 255, 255)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": null,
+      "imageCount": 36
+    },
+    {
+      "top": 662,
+      "height": 209,
+      "paddingTop": "0px",
+      "paddingBottom": "0px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": null,
+      "layout": null,
+      "imageCount": 1
+    },
+    {
+      "top": 907,
+      "height": 574,
+      "paddingTop": "24px",
+      "paddingBottom": "24px",
+      "bg": "rgba(0, 0, 0, 0)",
+      "maxWidth": "none",
+      "heading": "Payment Request",
+      "layout": null,
+      "imageCount": 20
+    }
+  ],
+  "nav": {
+    "position": "sticky",
+    "top": 0,
+    "height": 48,
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "none",
+    "borderBottom": "0px solid rgb(21, 17, 12)",
+    "boxShadow": "none",
+    "linkCount": 11,
+    "links": [
+      "",
+      "Docs",
+      "Components",
+      "Templates",
+      "Themes",
+      "Playground",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "ctaCount": 1,
+    "ctaSamples": [
+      {
+        "text": "Get started",
+        "bg": "rgb(21, 17, 12)",
+        "color": "rgb(255, 255, 255)",
+        "radius": "9999px",
+        "height": 32
+      }
+    ],
+    "logoLeft": 8,
+    "maxWidth": "none",
+    "padding": "0px",
+    "linkStyle": {
+      "text": "",
+      "family": "Figtree",
+      "size": "14px",
+      "weight": "400",
+      "lineHeight": "20.0004px",
+      "letterSpacing": "normal",
+      "color": "rgb(21, 17, 12)",
+      "transform": "none"
+    }
+  },
+  "buttons": [
+    {
+      "text": "Preview",
+      "bg": "rgba(223, 226, 229, 0.2)",
+      "color": "rgb(255, 255, 255)",
+      "border": "0px none rgb(255, 255, 255)",
+      "radius": "9999px",
+      "shadow": "none",
+      "height": 32,
+      "padding": "8px 12px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "family": "Figtree",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 106
+    },
+    {
+      "text": "Dashboard",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(21, 17, 12)",
+      "border": "0px none rgb(21, 17, 12)",
+      "radius": "9999px",
+      "shadow": "none",
+      "height": 32,
+      "padding": "8px 12px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "family": "Figtree",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 10
+    },
+    {
+      "text": "Docs",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(68, 85, 100)",
+      "border": "0px solid rgb(68, 85, 100)",
+      "radius": "12px",
+      "shadow": "none",
+      "height": 32,
+      "padding": "6px 12px",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "family": "Figtree",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 4
+    },
+    {
+      "text": "",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(21, 17, 12)",
+      "border": "0px none rgb(21, 17, 12)",
+      "radius": "12px",
+      "shadow": "none",
+      "height": 32,
+      "padding": "0px 8px",
+      "fontSize": "14px",
+      "fontWeight": "400",
+      "family": "Figtree",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 1
+    },
+    {
+      "text": "Templates",
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(21, 17, 12)",
+      "border": "0px solid rgb(21, 17, 12)",
+      "radius": "12px",
+      "shadow": "none",
+      "height": 32,
+      "padding": "6px 12px",
+      "fontSize": "14px",
+      "fontWeight": "600",
+      "family": "Figtree",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 1
+    },
+    {
+      "text": "Get started",
+      "bg": "rgb(21, 17, 12)",
+      "color": "rgb(255, 255, 255)",
+      "border": "0px none rgb(255, 255, 255)",
+      "radius": "9999px",
+      "shadow": "none",
+      "height": 32,
+      "padding": "8px 12px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "family": "Figtree",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 1
+    },
+    {
+      "text": "All",
+      "bg": "rgba(5, 54, 89, 0.098)",
+      "color": "rgb(21, 17, 12)",
+      "border": "0px none rgb(21, 17, 12)",
+      "radius": "9999px",
+      "shadow": "none",
+      "height": 32,
+      "padding": "8px 12px",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "family": "Figtree",
+      "letterSpacing": "normal",
+      "transform": "none",
+      "count": 1
+    }
+  ],
+  "input": {
+    "height": 6,
+    "bg": "rgba(0, 0, 0, 0)",
+    "border": "0px none rgb(0, 0, 0)",
+    "radius": "0px",
+    "padding": "0px",
+    "fontSize": "14px",
+    "shadow": "none"
+  },
+  "imagery": {
+    "count": 2,
+    "samples": [
+      {
+        "tag": "img",
+        "w": 134,
+        "h": 238,
+        "ratio": "0.56",
+        "radius": "0px",
+        "fit": "cover",
+        "alt": "The Salzach river and old town rooftops at dusk",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      },
+      {
+        "tag": "img",
+        "w": 372,
+        "h": 209,
+        "ratio": "1.78",
+        "radius": "0px",
+        "fit": "cover",
+        "alt": "A bright, colorful lifestyle scene",
+        "frameBg": "rgba(0, 0, 0, 0)",
+        "frameShadow": "none"
+      }
+    ],
+    "svgIllustrations": 9,
+    "gradients": 4,
+    "blurBlobs": 0
+  },
+  "cards": {
+    "count": 62,
+    "sample": {
+      "bg": "rgb(255, 255, 255)",
+      "border": "1px solid rgba(5, 54, 89, 0.098)",
+      "radius": "16px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+      "padding": "0px"
+    }
+  },
+  "footer": {
+    "height": 233,
+    "bg": "rgb(255, 255, 255)",
+    "paddingTop": "0px",
+    "paddingBottom": "0px",
+    "columns": 12,
+    "columnsTemplate": "none",
+    "linkCount": 21,
+    "largestText": {
+      "text": "",
+      "size": "16px",
+      "weight": "500",
+      "family": "Figtree",
+      "color": "rgb(21, 17, 12)"
+    },
+    "borderTop": "0px solid rgb(21, 17, 12)"
+  },
+  "motion": {
+    "libs": [],
+    "elementsWithTransition": 495,
+    "elementsWithAnimation": 1,
+    "transforms": 252,
+    "stickyElements": 6,
+    "videoCount": 0,
+    "canvasCount": 0,
+    "smoothScroll": "auto"
+  },
+  "layout": {
+    "pageHeight": 6015,
+    "containerMaxWidths": [
+      [
+        "680px",
+        22
+      ],
+      [
+        "max(80%, 280px)",
+        12
+      ],
+      [
+        "800px",
+        2
+      ],
+      [
+        "1200px",
+        2
+      ]
+    ],
+    "radiusRamp": [
+      [
+        "9999px",
+        217
+      ],
+      [
+        "16px",
+        166
+      ],
+      [
+        "10px",
+        160
+      ],
+      [
+        "12px",
+        61
+      ],
+      [
+        "6px",
+        52
+      ],
+      [
+        "28px",
+        14
+      ]
+    ],
+    "shadows": [
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+      "oklch(0 0 0 / 0.05) 0px 2px 4px 0px, oklch(0 0 0 / 0.1) 0px 4px 8px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0 0 0 / 0.05) 0px 2px 4px 0px, oklch(0 0 0 / 0.1) 0px 4px 12px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+      "rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklch(0 0 0 / 0.1) 0px 4px 6px 0px, oklch(0 0 0 / 0.15) 0px 12px 24px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 1px inset",
+      "rgba(0, 0, 0, 0.08) 0px 0px 0px 1px inset"
+    ],
+    "baseFontSize": "16px"
+  },
+  "scrolledNav": {
+    "height": 48,
+    "top": 0,
+    "bg": "rgba(0, 0, 0, 0)",
+    "backdrop": "none",
+    "boxShadow": "none",
+    "position": "sticky"
+  },
+  "mobileNav": {
+    "height": 48,
+    "visibleControls": [
+      "A",
+      "Search",
+      "Switch to dark mode",
+      "Community",
+      "GitHub",
+      "Get started",
+      "Open menu"
+    ],
+    "hasMenuButton": true
+  },
+  "label": "app screens / Astryx templates",
+  "capturedAt": "2026-12-22T10:18:20.168Z"
+}

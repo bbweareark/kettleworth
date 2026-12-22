@@ -40,7 +40,7 @@ export function MuscleFigure({ muscles, sex, className, size = "md", caption = t
         <img src={figureSrc(sex, lead)} srcSet={artSrcSet(figureSrc(sex, lead))} sizes="200px" loading="lazy" decoding="async" alt={lead ? `${GROUP_LABEL[lead]} lit on a bronze figure` : "Bronze figure"} className="size-full object-cover object-top" />
         <div aria-hidden className="absolute inset-0 bg-[radial-gradient(60%_60%_at_50%_45%,transparent_40%,rgba(0,0,0,0.35)_100%)]" />
       </div>
-      {caption && groups.length ? <figcaption className="max-w-[9rem] text-center text-2xs uppercase tracking-label text-fg-subtle">{groups.map((g) => GROUP_LABEL[g]).join(" · ")}</figcaption> : null}
+      {caption && groups.length ? <figcaption className="max-w-[9rem] text-center text-2xs  text-fg-subtle">{groups.map((g) => GROUP_LABEL[g]).join(" · ")}</figcaption> : null}
     </figure>
   );
 }
@@ -70,7 +70,7 @@ export function MuscleGrid({ setsByMuscle, lastWeek, sex, className }: { setsByM
         <div key={g} className={cn("relative overflow-hidden border transition-all", lit ? "border-volt" : "border-rule")}>
           <img src={figureSrc(sex, lit ? g : null, BACK_VIEW.has(g) ? "back" : "front")} srcSet={artSrcSet(figureSrc(sex, lit ? g : null, BACK_VIEW.has(g) ? "back" : "front"))} sizes="160px" loading="lazy" decoding="async" alt="" className={cn("aspect-[3/4] w-full object-cover object-top", !lit && "opacity-40 saturate-50")} />
           <div className="absolute inset-x-0 bottom-0 bg-[linear-gradient(180deg,transparent,rgba(0,0,0,0.75))] p-2">
-            <div className="text-2xs uppercase tracking-label text-fg-subtle">{GROUP_LABEL[g]}</div>
+            <div className="text-2xs  text-fg-subtle">{GROUP_LABEL[g]}</div>
             <div className="flex items-baseline gap-1"><span className={cn("font-display text-xl tabular", lit ? "text-fg" : "text-fg-subtle")}>{n}</span><span className="text-2xs text-fg-subtle">sets</span>{d !== 0 && lastWeek ? <span className={cn("ml-auto text-2xs tabular", d > 0 ? "text-fg" : "text-volt")}>{d > 0 ? "+" : ""}{d}</span> : null}</div>
           </div>
         </div>); })}

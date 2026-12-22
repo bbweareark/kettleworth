@@ -39,7 +39,7 @@ export function ThisWeek({ sessions, todayIso, openMissedId }: { sessions: Sess[
                 <Link href={`/app/session/${s.id}`} className={cn("group block rounded-md border p-3.5 transition-colors hover:border-rule-strong", day === todayIso || s.id === nextId || s.id === openMissedId ? "border-rule-strong bg-bg" : "border-rule")}>
                   <div className="flex items-center gap-2">
                     <span className="meta">{dayName}</span>
-                    {status ? <span className={cn("inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1 font-mono text-meta uppercase tracking-label", status.c)}>{s.status === "completed" ? <Check className="size-3" /> : null}{status.t}</span> : null}
+                    {status ? <span className={cn("inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1 font-mono text-meta ", status.c)}>{s.status === "completed" ? <Check className="size-3" /> : null}{status.t}</span> : null}
                     <span className="meta ml-auto whitespace-nowrap">{s.estimatedMinutes} min</span>
                     <ChevronRight className="size-4 shrink-0 text-fg-subtle group-hover:text-fg" />
                   </div>

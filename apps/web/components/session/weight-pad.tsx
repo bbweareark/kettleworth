@@ -80,7 +80,7 @@ export function Keypad({
                   aria-pressed={on}
                   onClick={() => onChange(String(v))}
                   className={cn(
-                    "h-11 shrink-0 touch-manipulation rounded-full border px-4 text-sm tabular transition-colors",
+"h-11 shrink-0 touch-manipulation rounded-full border px-4 text-sm tabular transition-colors",
                     on ? "border-fg bg-fg text-bg" : "border-rule text-fg-muted hover:border-rule-strong hover:text-fg",
                   )}
                 >
@@ -101,7 +101,7 @@ export function Keypad({
           <Key onClick={() => onChange(press(from("."), "."))} label="Decimal point">.</Key>
         ) : (
           <Key onClick={() => onChange("")} label={`Clear the ${label}`}>
-            <span className="font-mono text-meta uppercase tracking-label">clr</span>
+            <span className="font-mono text-meta ">clr</span>
           </Key>
         )}
         <Key onClick={() => onChange(press(from("0"), "0"))}>0</Key>

@@ -314,7 +314,7 @@ function PrescriptionNumerals({ sets }: { sets: PlannedSet[] }) {
   if (f.targetRpe) cells.push([String(f.targetRpe), "rpe"]);
   cells.push([`${Math.round(f.restSeconds / 60 * 10) / 10}`, "min rest"]);
   if (f.tempo) cells.push([f.tempo, "tempo"]);
-  return <div className="flex flex-wrap gap-x-5 gap-y-1">{cells.map(([v, l]) => <div key={l}><span className="font-display text-2xl tabular tracking-tighter">{v}</span><span className="ml-1 text-2xs uppercase tracking-label text-fg-subtle">{l}</span></div>)}</div>;
+  return <div className="flex flex-wrap gap-x-5 gap-y-1">{cells.map(([v, l]) => <div key={l}><span className="font-display text-2xl tabular tracking-tighter">{v}</span><span className="ml-1 text-2xs  text-fg-subtle">{l}</span></div>)}</div>;
 }
 /**
  * The set console. One set is in focus at a time with big tactile numerals: weight and reps step by real plate increments,
@@ -656,7 +656,7 @@ function Benchmark({ inst, units, onUse }: { inst: Instance; units: "metric" | "
       {b?.last ? (
         <>
           <div className="flex items-center justify-between gap-2">
-            <span className="text-2xs uppercase tracking-label text-fg-subtle">Last time · {dayMonth(b.last.date)}</span>
+            <span className="text-2xs  text-fg-subtle">Last time · {dayMonth(b.last.date)}</span>
             <button type="button" onClick={openHistory} className="inline-flex items-center gap-1 text-xs text-volt hover:underline">History <ChevronRight className="size-3.5" /></button>
           </div>
           <div className="mt-2 flex flex-wrap gap-1.5">

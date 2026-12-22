@@ -138,7 +138,7 @@ export function Intake({ initial, step, name, ai }: { initial: TrainingProfile |
               initial={reduce ? false : { opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
-              className="shrink-0 rounded-full border border-rule bg-surface/90 px-3 py-1 font-mono text-meta uppercase tracking-label text-volt backdrop-blur-sm"
+              className="shrink-0 rounded-full border border-rule bg-surface/90 px-3 py-1 font-mono text-meta  text-volt backdrop-blur-sm"
               title="Showing up counts: every answered step earns Growth"
             >
               {earned} Growth

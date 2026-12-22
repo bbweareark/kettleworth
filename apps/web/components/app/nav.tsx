@@ -126,7 +126,7 @@ export function AppNav({ name }: { name: string }) {
                 href={i.href}
                 aria-current={on ? "page" : undefined}
                 className={cn(
-                  "flex h-16 flex-col items-center justify-center gap-1.5 transition-colors",
+"flex h-16 flex-col items-center justify-center gap-1.5 transition-colors",
                   on ? "text-fg" : "text-fg-subtle",
                 )}
               >
@@ -136,9 +136,9 @@ export function AppNav({ name }: { name: string }) {
                 {/* Arc tracks its labels at 0.14em, which ran Programme straight into Progress
                     on a 360px phone. A tab label is the one place the label tracking has to
                     give: nine characters in a 72px cell. The variable is set rather than the
-                    property, because `meta` reads `--tracking-label` and wins a tie with a
+                    property, because `meta` reads `--` and wins a tie with a
                     `tracking-*` utility. Truncation stays as a backstop. */}
-                <span className="meta w-full truncate text-center [--tracking-label:0.02em]">{i.label}</span>
+                <span className="meta w-full truncate text-center [--:0.02em]">{i.label}</span>
               </Link>
             );
           })}
@@ -190,7 +190,7 @@ export function AppNav({ name }: { name: string }) {
                         onClick={() => setOpen(false)}
                         aria-current={on ? "page" : undefined}
                         className={cn(
-                          "flex items-baseline justify-between gap-4 py-3.5 font-display text-2xl transition-colors",
+"flex items-baseline justify-between gap-4 py-3.5 font-display text-2xl transition-colors",
                           on ? "text-volt" : "text-fg hover:text-fg-muted",
                         )}
                       >

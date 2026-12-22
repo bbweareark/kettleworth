@@ -7,7 +7,7 @@ import { cn } from "../lib/cn";
  * mono face at label size. Tone is carried by fill weight rather than by inventing hues: this
  * system has exactly one accent and it is rationed.
  */
-const badge = cva("inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-meta uppercase tracking-label", {
+const badge = cva("inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-mono text-meta ", {
   variants: {
     tone: {
       neutral: "border border-rule text-fg-muted",

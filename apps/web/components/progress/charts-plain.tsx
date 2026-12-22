@@ -25,7 +25,7 @@ export function NotYet({ value, label, hint }: { value?: string | null; label: s
     <div className="flex min-h-28 flex-col justify-center border-t border-rule py-5">
       <div className="min-w-0">
         {value ? <div className="font-display text-3xl tabular tracking-tight">{value}</div> : null}
-        <div className="text-2xs uppercase tracking-label text-fg-subtle">{label}</div>
+        <div className="text-2xs  text-fg-subtle">{label}</div>
         <p className="mt-1.5 text-sm text-fg-muted">{hint}</p>
       </div>
     </div>

@@ -59,7 +59,7 @@ export function QuestBoard({ board: initial, todayIso }: { board: Board; todayIs
     <section className="border-t border-rule pt-4" aria-label="Quest board">
       <div className="mb-4 flex flex-wrap items-center gap-3">
         <span className="eyebrow">Quest board</span>
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-rule px-3 py-1 text-2xs uppercase tracking-label text-fg-muted"><Shield className="size-3 text-volt" aria-hidden />{board.streakWeeks} week streak</span>
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-rule px-3 py-1 text-2xs  text-fg-muted"><Shield className="size-3 text-volt" aria-hidden />{board.streakWeeks} week streak</span>
         <span className="meta ml-auto tabular">{board.weekDone} / {board.weekPlanned} this week</span>
       </div>
 
@@ -70,8 +70,8 @@ export function QuestBoard({ board: initial, todayIso }: { board: Board; todayIs
             <div className="shrink-0 pt-0.5">{mainDone ? <Check className="size-5 text-fg" /> : <Swords className="size-5 text-fg-subtle" strokeWidth={1.5} />}</div>
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-2xs uppercase tracking-label text-volt">Main quest</span>
-                {board.main.overdue && !mainDone ? <span className="px-2 py-0.5 text-2xs uppercase tracking-label text-volt">From {pastDayLabel(board.main.scheduledOn, todayIso)}</span> : null}
+                <span className="text-2xs  text-volt">Main quest</span>
+                {board.main.overdue && !mainDone ? <span className="px-2 py-0.5 text-2xs  text-volt">From {pastDayLabel(board.main.scheduledOn, todayIso)}</span> : null}
                 <span className="ml-auto font-display text-sm tabular text-fg">+{board.main.points}</span>
               </div>
               <h3 className="mt-0.5 truncate font-display text-xl">{board.main.name}</h3>
@@ -123,7 +123,7 @@ function SideQuestCard({ quest, done, claimed, busy, onClaim }: { quest: SideQue
         <div className="shrink-0 pt-0.5">{done ? <Check className="size-5 text-fg" /> : <Timer className="size-5 text-fg-subtle" strokeWidth={1.5} />}</div>
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-2xs uppercase tracking-label text-fg">Side quest</span>
+            <span className="text-2xs  text-fg">Side quest</span>
             <span className="ml-auto font-display text-sm tabular">+{quest.points}</span>
           </div>
           <h3 className="mt-0.5 font-display text-xl">{quest.title}</h3>

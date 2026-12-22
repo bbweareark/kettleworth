@@ -101,7 +101,7 @@ export function ProductCard({ product, busy, onLog, onCancel }: { product: Produ
       <div className="flex items-start gap-3">
         {product.imageUrl ? <img src={product.imageUrl} alt="" className="size-16 shrink-0 bg-white object-contain p-1" /> : <div className="grid size-16 shrink-0 place-items-center bg-rule"><ScanBarcode className="size-6 text-fg-subtle" /></div>}
         <div className="min-w-0 flex-1">
-          <div className="text-2xs uppercase tracking-label text-fg">From the label</div>
+          <div className="text-2xs  text-fg">From the label</div>
           <div className="truncate font-display text-lg tracking-tight">{product.name}</div>
           <div className="text-xs text-fg-subtle">{product.brand ?? "Unknown brand"} · {product.per100.calories} kcal per 100 {product.unit}{product.servingLabel ? ` · serving ${product.servingLabel}` : ""}</div>
         </div>
