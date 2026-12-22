@@ -5,7 +5,6 @@ import { getProfile, ensureNutritionPlan, getOrBuildMealPlan, foodLogForDay } fr
 import { Readout, ReadoutRow } from "@kettleworth/ui";
 import { MealPlanView } from "@/components/nutrition/meal-plan";
 import { FoodLogView } from "@/components/nutrition/food-log";
-import { MacroRings } from "@/components/nutrition/macro-rings";
 import { Screen } from "@/components/app/screen";
 import { ScreenHero } from "@/components/app/hero";
 import { ART } from "@/lib/art";
@@ -68,16 +67,19 @@ export default async function Nutrition() {
           <Readout label="Water" value={(t.waterMl / 1000).toFixed(1)} unit="L" />
         </ReadoutRow>
 
-        <section className="border-t border-rule pt-4">
-          <h2 className="font-display text-xl">Where today stands.</h2>
-          <div className="mt-4">
-            <MacroRings targets={t} logged={eaten} />
-          </div>
-          <details className="mt-4 text-xs">
-            <summary className="cursor-pointer text-fg-muted transition-colors hover:text-fg">Why these numbers</summary>
-            <ul className="measure mt-2 space-y-1 text-fg-subtle">{t.rationale.map((r) => <li key={r}>{r}</li>)}</ul>
-          </details>
-        </section>
+        {/*
+          "Where today stands." is gone, and its MacroRings with it.
+          It stated today's calories and the three macros against their targets - and so does
+          the log immediately below it, which is also the surface you act on. Two readings of
+          the same four numbers, one above the other, in two different treatments, is the
+          redundancy `design/AUDIT.md` calls equal section weight: nothing dominates, so
+          nothing is the answer. The log keeps the numbers because the log is where you change
+          them. The reasoning behind the targets moves with it rather than being lost.
+        */}
+        <details className="border-t border-rule pt-4 text-xs">
+          <summary className="cursor-pointer text-fg-muted transition-colors hover:text-fg">Why these numbers</summary>
+          <ul className="measure mt-2 space-y-1 text-fg-subtle">{t.rationale.map((r) => <li key={r}>{r}</li>)}</ul>
+        </details>
 
         <FoodLogView date={today} initial={log.map((l) => ({ id: l.id, slot: l.slot, label: l.label, macros: l.macros, servings: l.servings, source: l.source as "manual" }))} targets={t} recipes={Object.values(mp.recipes).map((r) => ({ id: r.id, name: r.name, macros: r.macros }))} />
 

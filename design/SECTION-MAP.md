@@ -440,3 +440,14 @@ reference for them is **not** a marketing gallery - pillar 11, Astryx's dashboar
 | **Uppercase, where it survives** | Everywhere, at every size | — | Display-face **titles** only. The rule is the job the type is doing, not its size: Arc's title cards and coach callouts keep their caps because that is a manga panel's grammar and the owner kept that world; labels lose them everywhere |
 | **The week's load** (Today head) | Figure, unit, and a sentence of comparison | Astryx's statistic anatomy: **label, figure, delta with direction, sparkline over a stated period** | The sentence stays and gains the shape: a sparkline of the account's own `weeklyTonnage`, last 12 ISO weeks. It renders **only when two or more real weeks exist** - a sparkline is a claim about history and the Floor forbids inventing one |
 | **The session player** | Pill keypad, large targets, one accent | Deliberately **not** restyled | The concept's hard rule: no motion may cost a tap, delay a number or move a touch target. The in-gym screen keeps its radius, its targets and its behaviour exactly |
+
+## Nutrition and Coach, 22 Dec 2026
+
+Both already carried the label purge. What they needed was not styling - it was removing
+something. Astryx's dashboard (pillar 11) states each quantity **once**, in the place you can
+act on it, and its labels carry information the heading does not.
+
+| Surface | Before | Change | Why |
+|---|---|---|---|
+| **Nutrition** | "Where today stands." with macro rings, stating calories and the three macros against target - directly above "Today's log", stating calories and the three macros against target | The rings section is **deleted**, and `macro-rings.tsx` with it. The reasoning behind the targets moves into the log's own disclosure | Two readings of the same four numbers, stacked, in two treatments. The log keeps them because the log is the surface you change them on. `design/AUDIT.md` sign 3: nothing dominates, so nothing is the answer |
+| **Coach** | Label "This week, read back" directly above the title "Your week, read back." | The label carries **when the letter was written**, or says plainly there is not one yet | A label echoing its own heading is the eyebrow habit wearing a sentence. A label either carries what the title does not, or it should not be on the screen |

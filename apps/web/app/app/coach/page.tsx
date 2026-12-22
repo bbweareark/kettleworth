@@ -3,6 +3,7 @@ import { listLetters, coachHistory, aiAvailable, getProfile } from "@kettleworth
 import { redirect } from "next/navigation";
 import { CoachView } from "@/components/coach/coach-view";
 import { Screen } from "@/components/app/screen";
+import { dayMonth } from "@/lib/format";
 import { ScreenHero } from "@/components/app/hero";
 import { ART } from "@/lib/art";
 
@@ -27,7 +28,14 @@ export default async function Coach() {
         art={ART.coach}
         priority
         eyebrow={unread ? `Your coach · ${unread} unread` : "Your coach"}
-        label="This week, read back"
+        /*
+          The label used to read "This week, read back" directly above a title that reads
+          "Your week, read back." - a label echoing the heading under it, which is the eyebrow
+          habit wearing a sentence. A label either carries information the title does not, or
+          it should not be on the screen. This one now carries when the letter was written,
+          and says plainly when there is not one yet.
+        */
+        label={letters[0] ? `Written ${dayMonth(letters[0].weekStartsOn)}` : "No letter yet"}
         title={letters[0]?.headline ?? "Your week, read back."}
       />
 
