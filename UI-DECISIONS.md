@@ -882,3 +882,59 @@ the repository, equal section weight. The three worlds are kept at the owner's i
 | **Figures** | Plate-maths figure in the footer | hairline.lucasmarkes.com | A pointer-reactive line figure drawn on its rules, vendored not depended on (MIT) | The package - it is pre-1.0 |
 | **Floor & lint** | Floor applied; **88 eyebrows removed**; page shape: photographic | usehallmark.com | No eyebrows, no tracked capitals under 40px, no invented proof, no `transition: all` | `sloplint` **not run - Hallmark is not installed on this machine**; the Floor was walked by hand |
 | **Slop audit** | `design/AUDIT.md`, nine passes | github.com/heydamir/unslop (CC BY 4.0) | Seven signs found with file and line; spacing, colour, icons and copy passed with nothing to report | — |
+
+## Pillar 13, the lint, 22 Dec 2026: sloplint actually run
+
+Hallmark was not installed on this machine for the whole revamp, so the Floor was walked by hand
+three times and reported as "not run" rather than claimed as passed. It is installed now
+(github.com/nutlope/hallmark, MIT, v2.0.0, at `~/.claude/skills/hallmark`), and the hand-walk
+turns out to have been worth exactly what it cost.
+
+**First run: 34 FAIL across 129 files. Final run: 2 FAIL, both justified below.**
+
+What the hand-walk missed, and what it says about walking a Floor by eye:
+
+| Rule | Found | Why the eye missed it |
+|---|---|---|
+| **10a** animated layout | 10 | Four bars animating `width`, six `transition-all`. Every one looked right, because the defect is per-frame layout cost, not appearance |
+| **54** eyebrow before a heading | 10 | I fixed this exact defect on Coach by hand and thought it was the only one. It was in ten more places |
+| **63** middle-dot meta strings | 5 | Macro readouts joined by `·`. They read as data, so they never read as decoration |
+| **48** colour literals | 4 | Two of them in the hero scrim I wrote myself, in the same session I wrote "zero hard-coded colours" on the gate |
+| **67** uppercase at label size | 2 | One was Arc's manga dialogue, which I had explicitly argued was legitimate |
+| **19** a dash in copy | 1 | An em dash, in a repo whose owner has a standing rule against them |
+| **34** overflow-x on html/body | 1 | Never declared at all |
+
+The 48 finding opened a second one the lint could not see: `--kw-band-dark`, `--kw-band-light`
+and `--kw-band-light-ink` were **never declared**. The whole band system ran on `var(..., #hex)`
+fallbacks, so DESIGN.md documented three tokens that did not exist and the hex was duplicated
+five times. They are real `@theme` tokens now, which is also what let the hero's scrim stop
+spelling its ink out by hand.
+
+One fix went beyond what the lint asked: a sixth dot-chain built with `.join(" · ")`, which the
+linter cannot see because it is not a literal. Fixing only what the tool catches is gaming the
+gate rather than passing it.
+
+### The two remaining FAIL, and why they are not fixed
+
+Both are on `apps/web/app/globals.css`, and neither is a defect in the page.
+
+1. **Rule 34, `overflow-x: clip` on html and body.** It is declared - in
+   `packages/ui/src/styles/tokens.css`, which `globals.css` imports on its first line. sloplint
+   reads each CSS file alone and cannot follow `@import`. Two pieces of evidence rather than an
+   assertion: linted on its own, `tokens.css` returns **clean, 0 FAIL**; and in a real browser on
+   the running app, `getComputedStyle` returns `overflow-x: clip` for **both** `html` and `body`,
+   with `scrollWidth === clientWidth`. Duplicating the declaration into `globals.css` would
+   silence the tool and leave two places to keep in step, which is how this kind of rot starts.
+2. **Rule 20, the Hallmark stamp.** The stamp is Hallmark's own provenance block, and rules 7,
+   23, 42, 44 and 65 read their answers out of it. Kettleworth already records those decisions,
+   in `DESIGN.md`, this file and `design/choices.json`, because sensational-ui's own reference
+   says Hallmark's page-building flow "does not replace ours". Adding the stamp would create a
+   second decision record free to drift from the first. Declined on purpose, not overlooked.
+
+### Verified after the fixes
+
+100 screen-states (8 app routes x 3 worlds x 2 themes x 360/1280, plus the landing and library),
+**0 contrast failures, 0 horizontal overflow**. The four rewritten bars were measured in the
+running app at 0, 25, 40, 50, 75 and 100 per cent: visible width matches the value exactly at
+every one. 161 unit tests, 6 e2e on desktop and Pixel, typecheck clean, lint 0 errors, build
+succeeds.

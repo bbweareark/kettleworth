@@ -158,8 +158,7 @@ export default async function Today() {
 
         {!prog ? (
           <section className="border-t border-rule pt-4">
-            <p className="meta">No block yet</p>
-            <h2 className="mt-1 font-display text-2xl">Profile ready. Let&apos;s build the block.</h2>
+            <h2 className="font-display text-2xl">Profile ready. Let&apos;s build the block.</h2>
             <p className="measure mt-2 text-sm text-fg-muted">{rec.aiSummary ?? "A periodised plan from your goals, schedule and equipment."}</p>
           </section>
         ) : today ? (
@@ -194,8 +193,7 @@ export default async function Today() {
           />
         ) : (
           <section className="border-t border-rule pt-4">
-            <p className="meta">Block complete</p>
-            <h2 className="mt-1 font-display text-2xl">That block is finished.</h2>
+            <h2 className="font-display text-2xl">That block is finished.</h2>
             <p className="measure mt-2 text-sm text-fg-muted">Time to build the next one from where you are now.</p>
             <Button asChild className="mt-4"><Link href="/app/programme/new?continue=1">Build next block <ArrowRight /></Link></Button>
           </section>

@@ -24,8 +24,7 @@ export default async function Invite({ params }: { params: Promise<{ token: stri
   return (
     <Screen className="mx-auto max-w-lg">
       <div>
-        <p className="meta">Training invite</p>
-        <h1 className="mt-1 font-display text-3xl">
+        <h1 className="font-display text-3xl">
           {mine ? "This is your own link." : `${owner.displayName} wants to train with you.`}
         </h1>
         <p className="measure mt-3 text-sm text-fg-muted">

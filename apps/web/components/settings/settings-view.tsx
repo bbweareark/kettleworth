@@ -77,9 +77,15 @@ export function SettingsView({ user, profile, aiSummary, providerCount, ai }: { 
   return (
     <Screen className="mx-auto max-w-3xl">
       <div>
-        <p className="meta">Settings</p>
-        <h1 className="mt-1 font-display text-3xl">{user.name}</h1>
-        <p className="mt-1 text-sm text-fg-muted">{user.email}</p>
+        {/*
+          This was a "Settings" label above the account name as the heading - the one eyebrow on
+          the app that was carrying real information, because a bare name does not say which
+          screen you are on. Cutting it would have lost that, so the heading takes the job and
+          the account becomes what it actually is: the content of the screen, not its title.
+        */}
+        <h1 className="font-display text-3xl">Settings</h1>
+        <p className="mt-1 text-sm text-fg-muted">{user.name}</p>
+        <p className="text-sm text-fg-subtle">{user.email}</p>
       </div>
       <Panel title="Bars" note="Barbell weights are logged as the total, bar included. Set your gym's bars once and the session screen shows the plates for each side. Dumbbells are always the number on one dumbbell.">
         <div className="grid gap-3 sm:grid-cols-2">

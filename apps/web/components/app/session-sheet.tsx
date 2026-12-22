@@ -61,8 +61,12 @@ export function SessionSheet({
           </p>
         </div>
         {/* How far through the session is, as one hairline rather than as a widget. */}
-        <div aria-hidden className="mx-4 h-0.5 bg-rule sm:mx-6">
-          <div className="h-full bg-volt transition-[width] duration-500" style={{ width: `${totalSets ? (doneSets / totalSets) * 100 : 0}%` }} />
+        <div aria-hidden className="mx-4 h-0.5 overflow-x-clip bg-rule sm:mx-6">
+          {/* Slid, not widened: a transform costs no layout. See Progress for the full note. */}
+          <div
+            className="h-full bg-volt transition-transform duration-500"
+            style={{ transform: `translateX(${(totalSets ? (doneSets / totalSets) * 100 : 0) - 100}%)` }}
+          />
         </div>
         {note ? <p className="measure px-4 pt-3 text-sm text-fg-muted sm:px-6">{note}</p> : null}
 

@@ -107,7 +107,13 @@ export function ArcCharacter({ done, total, exerciseDone, resting, sex }: { done
             {done}
             <span className="text-lg text-fg-subtle"> / {total}</span>
           </p>
-          <p className="mt-2 font-display text-sm uppercase leading-tight text-fg-muted">{line}</p>
+          {/*
+            Arc speaks in capitals - that is the manga grammar the world is built on, and the
+            reference does it. What the Floor actually objects to is capitals at label size,
+            where they stop being a voice and start being hard to read. The line is a step
+            larger so the caps are legible rather than shouted small.
+          */}
+          <p className="mt-2 font-display text-base uppercase leading-tight text-fg-muted">{line}</p>
         </div>
       </div>
     </section>

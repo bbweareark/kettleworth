@@ -99,8 +99,7 @@ export function CoachView({ letters, history, ai, name }: { letters: Letter[]; h
       */}
       <section className="flex min-h-[560px] flex-col border-t border-rule pt-4">
         <div>
-          <p className="meta">Talk to your coach</p>
-          <h2 className="mt-1 font-display text-2xl leading-none tracking-tightest">Ask anything about your training, {name}.</h2>
+          <h2 className="font-display text-2xl leading-none tracking-tightest">Ask anything about your training, {name}.</h2>
           <p className="measure mt-2 text-sm text-fg-muted">Grounded in your profile, plan, logs and readiness. Changes go through the rules engine and are shown here.</p>
         </div>
         <div className="mt-4 flex-1 space-y-3 overflow-y-auto">

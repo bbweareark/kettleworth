@@ -39,7 +39,7 @@ export function DrinkBuilder({ initial, dailyTarget, busy, onLog }: { initial?: 
 
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
         {DRINKS.filter((x) => x.group === group).map((x) => { const Icon = ICON[x.id] ?? GROUPS.find((g) => g.id === x.group)!.Icon; const on = x.id === order.drink; return (
-          <button key={x.id} type="button" aria-pressed={on} onClick={() => pick(x.id)} className={cn("flex items-center gap-2 px-3 py-2.5 text-left text-sm border transition-all active:scale-[0.98]", on ? " border-volt text-fg" : "bg-rule border-rule text-fg-muted hover:text-fg")}><Icon className={cn("size-4 shrink-0", on && "text-volt")} /><span className="truncate">{x.name}</span></button>); })}
+          <button key={x.id} type="button" aria-pressed={on} onClick={() => pick(x.id)} className={cn("flex items-center gap-2 px-3 py-2.5 text-left text-sm border transition-[color,background-color,border-color,transform] active:scale-[0.98]", on ? " border-volt text-fg" : "bg-rule border-rule text-fg-muted hover:text-fg")}><Icon className={cn("size-4 shrink-0", on && "text-volt")} /><span className="truncate">{x.name}</span></button>); })}
       </div>
 
       <div className="grid gap-4 md:grid-cols-[1fr_auto]">

@@ -42,8 +42,7 @@ export function InvitePanel({ token, hasProfile }: { token: string | null; hasPr
 
   return (
     <section className="rounded-lg border border-rule bg-surface p-4" aria-label="Invite a training partner">
-      <p className="meta">Train with someone you know</p>
-      <h2 className="mt-1 font-display text-xl">Send them your link.</h2>
+      <h2 className="font-display text-xl">Send them your link.</h2>
       <p className="measure mt-2 text-sm text-fg-muted">
         When they accept, you can see each other&apos;s week and send messages. Nothing else about
         you is shared, and either of you can leave at any time.

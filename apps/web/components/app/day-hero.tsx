@@ -26,8 +26,7 @@ export function DonePanel({ name, summary, next, todayIso, unit }: { name: strin
   const vol = summary ? (unit === "kg" ? summary.volumeKg : Math.round(summary.volumeKg * 2.20462)) : 0;
   return (
     <section aria-label="Today's session is done" className="border-t border-rule pt-4">
-      <p className="meta">Done for today</p>
-      <h2 className="mt-1 font-display text-2xl">{name}, done.</h2>
+      <h2 className="font-display text-2xl">{name}, done.</h2>
       <p className="measure mt-2 text-sm text-fg-muted">The work is in. Eat, sleep, and let it turn into strength.</p>
       {summary ? (
         <dl className="mt-5 grid grid-cols-2 gap-x-4 gap-y-5 sm:grid-cols-4">

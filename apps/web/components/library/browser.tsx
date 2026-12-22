@@ -159,7 +159,11 @@ export function Thumb({ e, size }: { e: ExerciseSummary; size?: number }) {
         // eslint-disable-next-line @next/next/no-img-element
         <img src={src} alt="" loading="lazy" className="absolute inset-0 size-full object-cover" />
       ) : (
-        <span className="grid size-full place-items-center text-2xs text-fg-subtle">—</span>
+        // No photograph for this lift. A dash would be a shrug; the initial at least tells you
+        // which row you are looking at when the list is scrolled and the names are off-screen.
+        <span aria-hidden className="grid size-full place-items-center font-display text-sm text-fg-subtle">
+          {e.name.charAt(0)}
+        </span>
       )}
     </span>
   );

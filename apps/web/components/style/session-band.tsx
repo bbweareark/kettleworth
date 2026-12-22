@@ -124,7 +124,9 @@ function CarbonPlate({ done, total, exerciseDone, resting, name, setsDone, setsI
           <span
             key={i}
             className={cn(
-              "h-1.5 rounded-full transition-all duration-300",
+              // Colour crossfades; the capsule's width snaps. Transitioning the width would
+              // relayout this whole flex row every frame, up to twelve pips at a time.
+              "h-1.5 rounded-full transition-colors duration-300",
               i === setsDone && !exerciseDone ? "w-8 bg-volt" : i < setsDone ? "w-1.5 bg-fg" : "w-1.5 bg-rule",
             )}
           />

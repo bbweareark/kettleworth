@@ -331,9 +331,17 @@
     border-color: var(--color-rule);
   }
 
+  /*
+   * `clip` rather than `hidden`: `hidden` makes the element a scroll container, which silently
+   * breaks `position: sticky` on anything inside it and lets a child still be scrolled to.
+   * `clip` just cuts. Both elements need it - clipping only one leaves the other able to scroll.
+   * This is the backstop, not the fix: a section that bleeds (the landing's loading bar) carries
+   * its own `overflow-x-clip` so the overflow never reaches the document in the first place.
+   */
   html {
     color-scheme: dark;
     background: var(--color-bg);
+    overflow-x: clip;
   }
 
   [data-theme="light"] {
@@ -343,6 +351,7 @@
   body {
     background: var(--color-bg);
     color: var(--color-fg);
+    overflow-x: clip;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
@@ -842,12 +851,47 @@
  * as sign 3. These two bands are the fix, and they are deliberately the only two: a third
  * surface would turn pacing back into noise.
  */
+/*
+ * These three were written as fallbacks inside `var()` and declared nowhere, so the hex lived in
+ * the stylesheet three times over and DESIGN.md described tokens that did not exist. Declared in
+ * `@theme` they are real tokens, and Tailwind generates the utilities the bands actually want -
+ * `bg-band-dark`, `from-band-dark` - so a scrim no longer has to spell the ink out by hand.
+ *
+ * They sit outside the light/dark theme blocks on purpose: a band is a fixed surface, the same
+ * colour in either theme. That is what makes it a band and not a background.
+ */
+@theme {
+  --color-band-dark: #0d0f10;
+  --color-band-light: #f2f0ec;
+  --color-band-light-ink: #16191a;
+}
+
 @utility band-dark {
-  background: var(--kw-band-dark, #0d0f10);
+  background: var(--color-band-dark);
 }
 @utility band-light {
-  background: var(--kw-band-light, #f2f0ec);
-  color: var(--kw-band-light-ink, #16191a);
+  background: var(--color-band-light);
+  color: var(--color-band-light-ink);
+}
+
+/*
+ * Scrims. A scrim decides whether text over a photograph can be read, which makes it a colour
+ * decision, so it belongs with the other colour decisions rather than inline in four different
+ * components. Named here, they can also be checked: the contrast sweep reads a utility.
+ */
+@utility scrim-spot {
+  background: radial-gradient(
+    120% 85% at 8% 78%,
+    var(--color-band-dark) 0%,
+    color-mix(in oklab, var(--color-band-dark) 90%, transparent) 32%,
+    transparent 72%
+  );
+}
+@utility scrim-vignette {
+  background: radial-gradient(60% 60% at 50% 45%, transparent 40%, rgb(0 0 0 / 0.35) 100%);
+}
+@utility scrim-foot {
+  background: linear-gradient(180deg, transparent, rgb(0 0 0 / 0.75));
 }
 /*
  * A bone band is a different room, so it redefines the ground variables rather than patching

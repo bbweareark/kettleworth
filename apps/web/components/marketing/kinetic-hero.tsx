@@ -64,8 +64,8 @@ export function KineticHero({ cta }: { cta: { href: string; label: string } }) {
         headline at the top-left, and a foot behind the paragraph and the buttons. The middle
         of the frame, where the kettlebell and its light are, is left alone.
       */}
-      <div aria-hidden className="absolute inset-0 -z-10 bg-[radial-gradient(120%_85%_at_8%_78%,#0d0f10_0%,#0d0f10e6_32%,transparent_72%)]" />
-      <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-gradient-to-t from-[#0d0f10] via-[#0d0f10b3] to-transparent" />
+      <div aria-hidden className="absolute inset-0 -z-10 scrim-spot" />
+      <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-gradient-to-t from-band-dark via-band-dark/70 to-transparent" />
 
       <div className="flex min-h-[86svh] flex-col justify-end pb-10 pt-28 sm:min-h-[92svh] sm:pb-14">
         {/*

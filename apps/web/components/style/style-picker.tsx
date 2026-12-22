@@ -68,8 +68,7 @@ export function StylePicker({ current, locked }: { current: Style; locked: boole
   return (
     <Screen className="mx-auto max-w-3xl">
       <div>
-        <p className="meta">App theme</p>
-        <h1 className="mt-1 font-display text-3xl tracking-tightest">Choose your theme</h1>
+        <h1 className="font-display text-3xl tracking-tightest">Choose your theme</h1>
         <p className="measure mt-2 text-sm text-fg-muted">
           Three themes, the same engine underneath. The screens, the numbers and the plan are identical; what changes
           is the room they happen in and the words used to say well done. Pick the one that gets you to the gym, because

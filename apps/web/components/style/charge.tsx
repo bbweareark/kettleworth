@@ -79,7 +79,13 @@ export function ChargeRail({
   if (style === "sanctuary") {
     return (
       <div aria-hidden className={cn("relative h-1.5 w-full overflow-hidden bg-surface-2", className)}>
-        <div className="absolute inset-y-0 left-0 bg-gold/55 transition-[width] duration-200" style={{ width: `${pct}%` }}>
+        {/*
+          Translated rather than widened. It matters more here than elsewhere: the ember below is
+          pinned to this element's right edge, and `scaleX` would squash it into a smear. A full
+          width element slid left keeps the ember its true width and puts it exactly on the front
+          of the line.
+        */}
+        <div className="absolute inset-y-0 left-0 w-full bg-gold/55 transition-transform duration-200" style={{ transform: `translateX(${pct - 100}%)` }}>
           {/* The leading edge, brighter: a single ember at the front of the line. */}
           <span className={cn("absolute inset-y-0 right-0 w-[2px] bg-gold", !reduce && !full && "animate-pulse-soft")} />
         </div>
@@ -89,8 +95,8 @@ export function ChargeRail({
 
   // Carbon. A gauge on a plinth: one hairline, quarter ticks cut out of it, nothing moving.
   return (
-    <div aria-hidden className={cn("relative h-[3px] w-full bg-rule", className)}>
-      <div className="absolute inset-y-0 left-0 bg-volt transition-[width] duration-200" style={{ width: `${pct}%` }} />
+    <div aria-hidden className={cn("relative h-[3px] w-full overflow-x-clip bg-rule", className)}>
+      <div className="absolute inset-y-0 left-0 w-full bg-volt transition-transform duration-200" style={{ transform: `translateX(${pct - 100}%)` }} />
       {[25, 50, 75].map((p) => (
         <span key={p} className="absolute inset-y-0 w-px bg-bg" style={{ left: `${p}%` }} />
       ))}

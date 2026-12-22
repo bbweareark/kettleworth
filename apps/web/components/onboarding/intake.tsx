@@ -129,7 +129,7 @@ export function Intake({ initial, step, name, ai }: { initial: TrainingProfile |
         <div className="absolute inset-x-0 top-0 flex items-center justify-between gap-3 p-4 lg:p-8">
           <ol className="flex items-center gap-1.5" aria-label={`Chapter ${chapterIdx + 1} of ${CHAPTERS.length}: ${j.chapter}`}>
             {CHAPTERS.map((c, k) => (
-              <li key={c} className={cn("h-1 rounded-full transition-all", k < chapterIdx ? "w-6 bg-volt" : k === chapterIdx ? "w-10 bg-fg" : "w-3 bg-rule-strong")} title={c} />
+              <li key={c} className={cn("h-1 rounded-full transition-colors", k < chapterIdx ? "w-6 bg-volt" : k === chapterIdx ? "w-10 bg-fg" : "w-3 bg-rule-strong")} title={c} />
             ))}
           </ol>
           <AnimatePresence mode="popLayout" initial={false}>
@@ -148,7 +148,8 @@ export function Intake({ initial, step, name, ai }: { initial: TrainingProfile |
         <div className="absolute inset-x-0 bottom-0 p-4 lg:p-10">
           <AnimatePresence mode="wait" initial={false}>
             <motion.div key={stepDef.id} initial={reduce ? false : { opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} exit={reduce ? undefined : { opacity: 0, y: -8 }} transition={{ duration: 0.45, ease: [0.25, 1, 0.5, 1] }}>
-              <p className="meta text-volt">Chapter {chapterIdx + 1} of {CHAPTERS.length} · {j.chapter}</p>
+              {/* The pip row above already counts the chapters; this only needs to name one. */}
+              <p className="meta">{j.chapter}</p>
               <h1 className="mt-2 max-w-md font-display text-3xl leading-[1.02] lg:text-4xl">{j.headline}</h1>
               <p className="measure mt-2 hidden text-sm text-fg-muted lg:block">{j.sub}</p>
             </motion.div>
@@ -342,7 +343,7 @@ function StepBody({ id, p, set, baseline }: { id: StepId; p: P; set: (x: P) => v
     case "review": return (
       <div className="space-y-5">
         <div className="grid gap-3 sm:grid-cols-2">{STEPS.filter((s) => s.id !== "review").map((s) => (<div key={s.id} className="rounded-lg border border-rule bg-surface p-3"><div className="meta mb-1">{s.id.replace(/_/g, " ")}</div><div className="text-sm">{(function () { return summaryFor(s.id, p); })()}</div></div>))}</div>
-        {baseline ? (<div className="rounded-lg border border-rule bg-surface p-4"><h3 className="font-display mb-3 text-lg">Your baseline</h3><div className="grid grid-cols-2 gap-4 sm:grid-cols-4">{[["BMI", baseline.bmi], ["BMR", baseline.bmr, "kcal"], ["Maintenance", baseline.tdee, "kcal"], ["Target", baseline.targetCalories, "kcal"]].map(([l, v, u]) => (<div key={l as string}><div className="meta">{l as string}</div><div className="font-display text-xl tabular">{v ?? "-"} <span className="text-xs font-normal text-fg-muted">{u as string}</span></div></div>))}</div>{baseline.proteinG ? <p className="mt-3 text-sm text-fg-muted">Macros: {baseline.proteinG} g protein · {baseline.carbsG} g carbs · {baseline.fatG} g fat</p> : null}<ul className="mt-3 space-y-1.5 text-sm text-fg-muted">{baseline.explanations.map((e) => <li key={e} className="flex gap-2"><span className="mt-2 size-1 shrink-0 rounded-full bg-volt" />{e}</li>)}</ul></div>) : null}
+        {baseline ? (<div className="rounded-lg border border-rule bg-surface p-4"><h3 className="font-display mb-3 text-lg">Your baseline</h3><div className="grid grid-cols-2 gap-4 sm:grid-cols-4">{[["BMI", baseline.bmi], ["BMR", baseline.bmr, "kcal"], ["Maintenance", baseline.tdee, "kcal"], ["Target", baseline.targetCalories, "kcal"]].map(([l, v, u]) => (<div key={l as string}><div className="meta">{l as string}</div><div className="font-display text-xl tabular">{v ?? "-"} <span className="text-xs font-normal text-fg-muted">{u as string}</span></div></div>))}</div>{baseline.proteinG ? <p className="mt-3 text-sm text-fg-muted">Macros: {baseline.proteinG} g protein, {baseline.carbsG} g carbs, {baseline.fatG} g fat</p> : null}<ul className="mt-3 space-y-1.5 text-sm text-fg-muted">{baseline.explanations.map((e) => <li key={e} className="flex gap-2"><span className="mt-2 size-1 shrink-0 rounded-full bg-volt" />{e}</li>)}</ul></div>) : null}
         <p className="text-sm"><span className="text-volt">{Math.min(12, STEPS.length - 1) * INTAKE_STEP_POINTS} Growth earned before lifting a thing.</span> Building the programme adds {INTAKE_COMPLETE_POINTS} more. Showing up is the first rep.</p>
         <p className="text-xs text-fg-subtle">Not medical advice. Kettleworth builds general fitness guidance from what you&apos;ve told us; check with a professional if you have a medical condition.</p>
       </div>);
