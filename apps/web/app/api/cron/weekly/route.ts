@@ -18,13 +18,22 @@ import { generateWeeklyLetter, runWeeklyAdaptation } from "@kettleworth/api";
  * call below cannot run without one.
  */
 /*
- * A batch is 200 users and each one is an AI call awaited in turn, so the invocation needs a
- * budget far larger than a page render's. This is the platform maximum on the current plan;
- * it is still not enough for 200 serial top-tier calls, which is why CRON_BATCH exists and
- * why the real answer - a queue, so the calls are not serial at all - is in the record as
- * open rather than claimed as fixed here.
+ * A batch is a page of users and each one is an AI call awaited in turn, so the invocation
+ * needs a budget far larger than a page render's.
+ *
+ * **300 is the ceiling this account actually has.** The first version of this line said 800
+ * and called it "the platform maximum" without checking the plan; the Hobby plan caps a
+ * serverless function at 300 seconds, so the builder rejected every deployment from the
+ * moment it landed - `STATIC_BUILD_NO_OUT_DIR` at first glance, `invalid maxDuration` once
+ * the project was linked properly - and production served a stale build for twenty-five days
+ * while an HTTP 200 made it look healthy. Raising this past 300 again needs a paid plan, not
+ * a larger number.
+ *
+ * It is still not enough for a whole batch of serial top-tier calls, which is why CRON_BATCH
+ * exists and why the real answer - a queue, so the calls are not serial at all - is open in
+ * SHIP-READINESS.md rather than claimed as fixed here.
  */
-export const maxDuration = 800;
+export const maxDuration = 300;
 
 const OFF = new Set(["off", "0", "false", "no"]);
 const flag = (name: string, dflt = true) => { const v = process.env[name]?.trim().toLowerCase(); return v == null || v === "" ? dflt : !OFF.has(v); };
